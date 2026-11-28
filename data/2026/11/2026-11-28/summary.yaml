@@ -1,0 +1,12 @@
+"date": "2026-11-28"
+"generated_at": "2026-11-29 05:54:55 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 3
+"sources":
+  - "aws_whats_new"
+"overview": |
+  この日は What's New の 3 本で、エージェント向けのグラフ、オブザーバビリティ、時系列データベースの更新でした。Amazon Neptune は、エージェント・ユーザー・タスクごとに専用のグラフを持たせられる計算モード Neptune Graph Sessions を導入しました。プロビジョニングされたグラフの最小 16 m-NCU を払わずに、作成時に 4 s-NCU か 8 s-NCU の開始サイズを選び、その 2 倍までメモリーの余裕があり、使ったメモリー分だけ課金されます。アイドルが 15 分続くと自動でゼロまでスケールし、次のクエリで数秒で再開してデータも保持され、openCypher で他の Neptune Analytics のグラフと同じように問い合わせられます。Amazon CloudWatch は、AWS サービスのメトリクスを PromQL で問い合わせられる OpenTelemetry のデータポイントに変換し、ARN・クラウドプロバイダー・リージョン・アカウント ID のリソース属性を付ける基本的な OpenTelemetry エンリッチメントを追加料金なしで提供し始めました (リソースタグを PromQL のラベルにするリソースタグエンリッチメントは OTel Vended Metric Enrichment として有料、CloudWatch Omni のセットアップ時は既定で有効)。Amazon Timestream for InfluxDB 3 は、InfluxDB 3 Enterprise クラスターでライター・リーダー・コンパクターのノードロールごとに別のインスタンスサイズを割り当てられるヘテロジニアスクラスターに対応し、追加料金はなく、選んだサイズの標準料金がかかります。
+"topics":
+  - "グラフ・AI: Neptune Graph Sessions (4/8 s-NCU から開始、15 分のアイドルでゼロにスケールし数秒で再開、エージェントごとのグラフ向け)"
+  - "オブザーバビリティ: CloudWatch が AWS サービスメトリクスの基本 OpenTelemetry エンリッチメントを追加料金なしで提供し PromQL で問い合わせ可能に"
+  - "時系列 DB: Timestream for InfluxDB 3 がノードロールごとにサイズを変えられるヘテロジニアスクラスターに対応 (追加料金なし)"
