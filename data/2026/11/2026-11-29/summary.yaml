@@ -1,0 +1,15 @@
+"date": "2026-11-29"
+"generated_at": "2026-11-30 22:01:14 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 12
+"sources":
+  - "aws_whats_new"
+"overview": |
+  この日は What's New の 12 本で、エージェント・AI 関連のプレビューと、ハイブリッド・マルチクラウド向けの新機能が並びました。AWS IAM Credential Broker がパブリックプレビューとなり、アプリケーションやエージェントが Snowflake、Databricks、Salesforce、Azure や GCP のサービスなどにアクセスできるようにします。Amazon CloudWatch は、処理時間とメモリーを最も消費している関数を示す OpenTelemetry ネイティブのプロファイリング「profiles」をパブリックプレビューで、テレメトリーを継続的に分析してサービスや AI エージェントの問題をプロアクティブに検出する「observations」をプレビューで発表しました。AWS Backup は Cohesity のデータ保護技術を使ってオンプレミスと AWS 上のセルフマネージドワークロードの保護に対応し、AWS Systems Manager Cloud Extensions は AWS が作成したロジックをお客様のコンピューティング環境で直接動かす機能として一般提供になりました。ワークロードの配置先を判断するオープンソースツール Multicloud Placement Advisor (MPA) も発表されています。Amazon EC2 High Memory U8inh インスタンスは最大 2,064 vCPU と 48TB のメモリーを持ち、EC2 で最大のメモリー量で、HPE Compute Scale-Up Server 3250 をベースにしています。そのほか、AWS Transform for mainframe の承認済み要件からモダナイズ後のアプリケーションを構築する modernization build agent (プレビュー)、SageMaker AI のモデル・特徴量グループ・評価器・データセットを AWS Glue Data Catalog に自動でカタログ化する機能、Amazon WorkSpaces で人と AI エージェントが同じ環境で作業できるエージェント機能 (プレビュー)、AWS への支払いを効率化する Microsoft Teams アプリ AWS Payments Manager、サービスパートナー向けの AWS Forward Deployed Engineering (FDE) コンピテンシーが発表されました。
+"topics":
+  - "セキュリティ・ID: AWS IAM Credential Broker (パブリックプレビュー) で Snowflake・Databricks・Salesforce・Azure・GCP などへのアクセスを仲介"
+  - "オブザーバビリティ: CloudWatch profiles (OpenTelemetry ネイティブのプロファイリング、パブリックプレビュー) と observations (プロアクティブなインシデント検出、プレビュー)"
+  - "ハイブリッド・マルチクラウド: AWS Backup がオンプレミス・セルフマネージドワークロードを保護 (Cohesity の技術)、Systems Manager Cloud Extensions が GA、Multicloud Placement Advisor (オープンソース)"
+  - "コンピューティング: EC2 High Memory U8inh (最大 2,064 vCPU・48TB メモリー、EC2 で最大)"
+  - "AI・エージェント: AWS Transform for mainframe の modernization build agent (プレビュー)、WorkSpaces のエージェント機能 (プレビュー)、SageMaker AI 資産の Glue Data Catalog 自動カタログ化"
+  - "その他: AWS Payments Manager (Microsoft Teams アプリ)、AWS Forward Deployed Engineering コンピテンシー"
