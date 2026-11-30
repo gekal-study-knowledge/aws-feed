@@ -1,15 +1,17 @@
 "date": "2026-11-29"
-"generated_at": "2026-11-30 22:01:14 JST"
+"generated_at": "2026-12-01 06:01:16 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 12
+"article_count": 21
 "sources":
   - "aws_whats_new"
 "overview": |
-  この日は What's New の 12 本で、エージェント・AI 関連のプレビューと、ハイブリッド・マルチクラウド向けの新機能が並びました。AWS IAM Credential Broker がパブリックプレビューとなり、アプリケーションやエージェントが Snowflake、Databricks、Salesforce、Azure や GCP のサービスなどにアクセスできるようにします。Amazon CloudWatch は、処理時間とメモリーを最も消費している関数を示す OpenTelemetry ネイティブのプロファイリング「profiles」をパブリックプレビューで、テレメトリーを継続的に分析してサービスや AI エージェントの問題をプロアクティブに検出する「observations」をプレビューで発表しました。AWS Backup は Cohesity のデータ保護技術を使ってオンプレミスと AWS 上のセルフマネージドワークロードの保護に対応し、AWS Systems Manager Cloud Extensions は AWS が作成したロジックをお客様のコンピューティング環境で直接動かす機能として一般提供になりました。ワークロードの配置先を判断するオープンソースツール Multicloud Placement Advisor (MPA) も発表されています。Amazon EC2 High Memory U8inh インスタンスは最大 2,064 vCPU と 48TB のメモリーを持ち、EC2 で最大のメモリー量で、HPE Compute Scale-Up Server 3250 をベースにしています。そのほか、AWS Transform for mainframe の承認済み要件からモダナイズ後のアプリケーションを構築する modernization build agent (プレビュー)、SageMaker AI のモデル・特徴量グループ・評価器・データセットを AWS Glue Data Catalog に自動でカタログ化する機能、Amazon WorkSpaces で人と AI エージェントが同じ環境で作業できるエージェント機能 (プレビュー)、AWS への支払いを効率化する Microsoft Teams アプリ AWS Payments Manager、サービスパートナー向けの AWS Forward Deployed Engineering (FDE) コンピテンシーが発表されました。
+  この日は What's New の 21 本で、エージェント・AI 関連のプレビュー、ハイブリッド・マルチクラウド向けの新機能に加え、Amazon Connect Customer のコンタクトセンター向け AI 機能がまとまって発表されました。AWS IAM Credential Broker がパブリックプレビューとなり、アプリケーションやエージェントが Snowflake、Databricks、Salesforce、Azure や GCP のサービスなどにアクセスできるようにします。Amazon CloudWatch は、処理時間とメモリーを最も消費している関数を示す OpenTelemetry ネイティブのプロファイリング「profiles」をパブリックプレビューで、テレメトリーを継続的に分析してサービスや AI エージェントの問題をプロアクティブに検出する「observations」をプレビューで発表しました。AWS Backup は Cohesity のデータ保護技術を使ってオンプレミスと AWS 上のセルフマネージドワークロードの保護に対応し、AWS Systems Manager Cloud Extensions は AWS が作成したロジックをお客様のコンピューティング環境で直接動かす機能として一般提供になりました。ワークロードの配置先を判断するオープンソースツール Multicloud Placement Advisor (MPA) も発表されています。Amazon EC2 High Memory U8inh インスタンスは最大 2,064 vCPU と 48TB のメモリーを持ち、EC2 で最大のメモリー量で、HPE Compute Scale-Up Server 3250 をベースにしています。Amazon Connect Customer では、Customer Profiles の専用 LLM による予測インサイトと新しいインテントシグナルの一般提供、AI エージェントが顧客の課題ごとに画面を整理するエージェントワークスペースの AI 駆動エクスペリエンス、ワークスペースでのリアルタイムデータ連携、Web サイトへのステップバイステップガイドの埋め込み、エンドカスタマーを模擬する AI エージェントによる音声・チャット体験の検証、150 を超えるメトリクスの先まで自然言語で掘り下げられる「データとのチャット」の一般提供が発表されました。データ基盤では、20 の AWS サービスのメタデータを 100 以上の Apache Iceberg 形式のシステムテーブルとして S3 Tables に公開し、Athena や Redshift、Kiro のスキルなどから参照できるようになり、SageMaker Unified Studio もドメインのプロジェクト・ユーザープロファイル・リソースの日次スナップショットをシステムテーブルで提供します。そのほか、AWS Transform for mainframe の承認済み要件からモダナイズ後のアプリケーションを構築する modernization build agent (プレビュー)、SageMaker AI のモデル・特徴量グループ・評価器・データセットを AWS Glue Data Catalog に自動でカタログ化する機能、Amazon WorkSpaces で人と AI エージェントが同じ環境で作業できるエージェント機能 (プレビュー)、ライフサイエンス・通信・石油ガス・電力・金融・自動車・法務向けの AWS Quick の業界別プラグイン・エージェント・スキル・コネクター (プレビュー)、AWS への支払いを効率化する Microsoft Teams アプリ AWS Payments Manager、サービスパートナー向けの AWS Forward Deployed Engineering (FDE) コンピテンシーが発表されました。
 "topics":
   - "セキュリティ・ID: AWS IAM Credential Broker (パブリックプレビュー) で Snowflake・Databricks・Salesforce・Azure・GCP などへのアクセスを仲介"
   - "オブザーバビリティ: CloudWatch profiles (OpenTelemetry ネイティブのプロファイリング、パブリックプレビュー) と observations (プロアクティブなインシデント検出、プレビュー)"
   - "ハイブリッド・マルチクラウド: AWS Backup がオンプレミス・セルフマネージドワークロードを保護 (Cohesity の技術)、Systems Manager Cloud Extensions が GA、Multicloud Placement Advisor (オープンソース)"
   - "コンピューティング: EC2 High Memory U8inh (最大 2,064 vCPU・48TB メモリー、EC2 で最大)"
-  - "AI・エージェント: AWS Transform for mainframe の modernization build agent (プレビュー)、WorkSpaces のエージェント機能 (プレビュー)、SageMaker AI 資産の Glue Data Catalog 自動カタログ化"
+  - "Amazon Connect Customer: Customer Profiles の予測インサイト GA、エージェントワークスペースの AI 駆動エクスペリエンスとリアルタイムデータ連携、Web サイトへのガイド埋め込み、模擬エンドカスタマーによる検証、データとのチャット GA"
+  - "データ基盤: 20 サービス・100 以上のシステムテーブル (Iceberg、S3 Tables) と分析ビジュアライゼーション、SageMaker Unified Studio のシステムテーブル、SageMaker AI 資産の Glue Data Catalog 自動カタログ化"
+  - "AI・エージェント: AWS Transform for mainframe の modernization build agent (プレビュー)、WorkSpaces のエージェント機能 (プレビュー)、AWS Quick の業界別プラグイン等 (プレビュー)"
   - "その他: AWS Payments Manager (Microsoft Teams アプリ)、AWS Forward Deployed Engineering コンピテンシー"
