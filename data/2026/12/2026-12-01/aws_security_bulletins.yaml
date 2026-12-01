@@ -1,0 +1,9 @@
+"entries":
+  "5fe08baace97b21cb38d0fa1b4938d11":
+    "id": "5fe08baace97b21cb38d0fa1b4938d11"
+    "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/"
+    "published": "2026-12-01 05:10:27"
+    "fetched": "2026-12-01 14:27:44"
+    "summary": "<p><b>Bulletin ID:</b> 2026-204-AWS<br /> <b>Publication Date:</b> 11/30/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclosure of the key.</p> \n<p><b>Impacted versions:</b> &lt; 0.8.8</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-204-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-01 14:27:44 JST"
