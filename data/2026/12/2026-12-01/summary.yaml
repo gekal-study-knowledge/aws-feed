@@ -1,0 +1,18 @@
+"date": "2026-12-01"
+"generated_at": "2026-12-01 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 6
+"sources":
+  - "aws_japan_blog"
+  - "aws_news_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 4 ソースから 6 本で、re:Invent 期間中の EBS の大型発表とセキュリティ速報が中心でした。Amazon EBS はマルチアベイラビリティーゾーンボリュームを発表し、利用者が選んだスタンバイ AZ へデータを同期書き込みすることで RPO ゼロを実現し、耐久性は io2 で 99.99999999% (10 ナイン)、gp3 で 99.9999% (6 ナイン) となり、フェイルオーバーは API 1 回で開始できます。多くのリージョンで利用可能です。あわせて、プロビジョニングしたサイズではなく保存したデータ量に課金する Adaptive Volumes を発表しました。gp3a は 250 GB 超のボリュームで gp3 比最大 50%、io2a は io2 比最大 25% ストレージコストを下げ、性能と耐久性は gp3・io2 と同等です。gp3a はベースラインの IOPS とスループットを含まず性能を別に購入する形で、ボリューム上のデータが 500 GB を超えると最大 28% 安いストレージ単価が自動で適用され、TRIM は既定で有効です。AWS Interconnect - last mile は AT&T で一般提供となり、2 か所の物理的に分かれた拠点に 4 本の冗長リンクで接続し、Direct Connect ポートまで 99.99% の可用性 SLA、既定で MACsec 暗号化、1〜100 Gbps のオンデマンド拡張に対応します。提供はバージニア北部メトロからで、サンノゼは 2026 年 12 月末までに続き、Lumen に次ぐ GA で Megaport と Equinix はプレビューです。セキュリティ速報では、Strands Agents Tools 0.8.8 未満の http_request ツールで、許可リストのホストに紐づけた API キーが別ホストへのリダイレクト時に X-API-Key ヘッダーで転送されてしまう CVE-2026-137930 (Bulletin ID 2026-204-AWS) が公表され、影響は API キーの漏えいに限られます。AWS News Blog は、新しい AWS Amplify、チーム向けの共有 Kiro Crew、AWS Emulator、Lambda Web Functions など、アイデアからアプリまでの開発者向けの新しい道筋をまとめています。日本語ブログは週刊AWS (11 月 23 日週) で、AWS WAF の API・AI エンドポイントの検出と保護および新料金体系、API Gateway の API Portal、Elastic Load Balancing for Envoy の GA、Amazon Transcribe Turbo (プレビュー)、AWS Backup のオンプレミスワークロード保護、AWS IAM Credential Broker (プレビュー)、ACM の Essentials・Pro プランなどを紹介しています。
+"topics":
+  - "EBS マルチ AZ ボリューム: 2 AZ への同期書き込みで RPO ゼロ、耐久性 io2 で 10 ナイン・gp3 で 6 ナイン、API 1 回でフェイルオーバー"
+  - "EBS Adaptive Volumes: 保存データ量に課金、gp3a は gp3 比最大 50% (250 GB 超)・io2a は io2 比最大 25% 削減、500 GB 超で最大 28% 安い単価、TRIM 既定有効"
+  - "ネットワーク: AWS Interconnect - last mile が AT&T で GA (99.99% SLA、MACsec、1〜100 Gbps、バージニア北部から・サンノゼは 2026 年 12 月末まで)"
+  - "セキュリティ速報: CVE-2026-137930 (2026-204-AWS) Strands Agents Tools 0.8.8 未満の http_request ツールでリダイレクト時に API キーが漏えい"
+  - "開発者向け: 新しい AWS Amplify、共有 Kiro Crew、AWS Emulator、Lambda Web Functions"
+  - "日本語ブログ: 週刊AWS (11 月 23 日週) で AWS WAF の API・AI エンドポイント保護、API Gateway の API Portal、ELB for Envoy GA、Transcribe Turbo、IAM Credential Broker など"
