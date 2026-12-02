@@ -1,18 +1,22 @@
 "date": "2026-12-01"
-"generated_at": "2026-12-01 22:02:00 JST"
+"generated_at": "2026-12-02 22:02:04 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 6
+"article_count": 30
 "sources":
   - "aws_japan_blog"
   - "aws_news_blog"
   - "aws_security_bulletins"
   - "aws_whats_new"
 "overview": |
-  この日は 4 ソースから 6 本で、re:Invent 期間中の EBS の大型発表とセキュリティ速報が中心でした。Amazon EBS はマルチアベイラビリティーゾーンボリュームを発表し、利用者が選んだスタンバイ AZ へデータを同期書き込みすることで RPO ゼロを実現し、耐久性は io2 で 99.99999999% (10 ナイン)、gp3 で 99.9999% (6 ナイン) となり、フェイルオーバーは API 1 回で開始できます。多くのリージョンで利用可能です。あわせて、プロビジョニングしたサイズではなく保存したデータ量に課金する Adaptive Volumes を発表しました。gp3a は 250 GB 超のボリュームで gp3 比最大 50%、io2a は io2 比最大 25% ストレージコストを下げ、性能と耐久性は gp3・io2 と同等です。gp3a はベースラインの IOPS とスループットを含まず性能を別に購入する形で、ボリューム上のデータが 500 GB を超えると最大 28% 安いストレージ単価が自動で適用され、TRIM は既定で有効です。AWS Interconnect - last mile は AT&T で一般提供となり、2 か所の物理的に分かれた拠点に 4 本の冗長リンクで接続し、Direct Connect ポートまで 99.99% の可用性 SLA、既定で MACsec 暗号化、1〜100 Gbps のオンデマンド拡張に対応します。提供はバージニア北部メトロからで、サンノゼは 2026 年 12 月末までに続き、Lumen に次ぐ GA で Megaport と Equinix はプレビューです。セキュリティ速報では、Strands Agents Tools 0.8.8 未満の http_request ツールで、許可リストのホストに紐づけた API キーが別ホストへのリダイレクト時に X-API-Key ヘッダーで転送されてしまう CVE-2026-137930 (Bulletin ID 2026-204-AWS) が公表され、影響は API キーの漏えいに限られます。AWS News Blog は、新しい AWS Amplify、チーム向けの共有 Kiro Crew、AWS Emulator、Lambda Web Functions など、アイデアからアプリまでの開発者向けの新しい道筋をまとめています。日本語ブログは週刊AWS (11 月 23 日週) で、AWS WAF の API・AI エンドポイントの検出と保護および新料金体系、API Gateway の API Portal、Elastic Load Balancing for Envoy の GA、Amazon Transcribe Turbo (プレビュー)、AWS Backup のオンプレミスワークロード保護、AWS IAM Credential Broker (プレビュー)、ACM の Essentials・Pro プランなどを紹介しています。
+  この日は 4 ソースから 30 本 (What's New 26 本、日本語ブログ 2 本、News Blog 1 本、セキュリティ速報 1 本) で、re:Invent の発表が一気に流れ込み、EBS の大型発表、Graviton5 世代の新インスタンス、AI エージェントのセキュリティとガバナンス、DuckDB を軸にした分析サービスが中心でした。Amazon EBS はマルチアベイラビリティーゾーンボリュームを発表し、利用者が選んだスタンバイ AZ へデータを同期書き込みして 2 つの AZ で揃えた状態を保てるようになり、RPO ゼロを実現し、耐久性は io2 で 99.99999999% (10 ナイン)、gp3 で 99.9999% (6 ナイン)、フェイルオーバーは API 1 回で開始できます。あわせて、プロビジョニングしたサイズではなく保存したデータ量に課金する Adaptive Volumes を発表し、gp3a は 250 GB 超のボリュームで gp3 比最大 50%、io2a は io2 比最大 25% ストレージコストを下げます。AWS Interconnect - last mile は AT&T で一般提供となり、2 か所の物理的に分かれた拠点に 4 本の冗長リンクで接続し、Direct Connect ポートまで 99.99% の可用性 SLA、既定で MACsec 暗号化、1〜100 Gbps のオンデマンド拡張に対応します。コンピューティングでは、NVIDIA Vera Rubin NVL72 を搭載し 72 基の Rubin GPU を 1 つの NVLink ドメインでつなぐ EC2 P7-VeraRubin UltraServers と P7-Rubin インスタンスが一般提供となり、P6e-GB300 UltraServers 比で GPU 演算 2.3 倍、GPU メモリ帯域 2.4 倍です。Graviton5 世代では、ストレージ最適化の I9g / I9ge (最大 45TB の NVMe、前世代比最大 25% の演算性能) とメモリ最適化の X9g / X9gd (最大 3TiB、DDR5 8800 MT/s、L3 キャッシュ 5 倍) が一般提供、ネットワーク最適化の C9gn (Nitro v7 カード初搭載、最大 600 Gbps) と EDA 向け高周波数版の X9gdz (最大 96 vCPU、1.5TiB) がプレビューとなり、Apple M6 / M5 Pro チップの EC2 M6 Mac と M5 Pro Mac もプレビューです。エージェント関連では、ビジネスの用語や計算ルールをコンテキストグラフにまとめ MCP 経由でエージェントに渡す AWS Context が一般提供となり AWS Quick からも利用可能に、自動推論でエージェントを範囲内に留める AWS Greenlight がプレビュー、IAM と EKS Pod Identity が SPIFFE 準拠のエージェント・ワークロード ID をプレビューで提供、Amazon Bedrock Gateway とスマートルーティングがゲート付きプレビュー、CloudWatch Omni がエージェントの実験・コスト (プレビュー)・SLO に対応、Billing and Cost Management に Bedrock・Quick・Kiro の AI 支出を可視化して予算で止められる無料の AI コストガバナンスが加わりました。セキュリティでは、AWS Continuum が脅威対応 (Continuum for threats)、AWS・Azure・Google Cloud にまたがるシャドーエージェントの検出 (Continuum for agents)、統合 Web アプリをいずれもゲート付きプレビューで追加し、旧 AWS Security Agent の継続的ペネトレーションテストと脅威モデリングが一般提供、コード脆弱性機能は OpenAI Daybreak と連携しました。ハードウェアキーでクレデンシャルを封印するオープンソースの AWS Credential Daemon (credsd) もプレビューです。分析では、Athena powered by DuckDB がプレビューで Athena v3 比最大 2 倍速・最大 50% 安く、Redshift はローカルの DuckDB から Redshift SQL を実行できる拡張機能と、約 2 秒で SQL を実行できる Redshift Serverless の express 構成を提供しました。セキュリティ速報では、Strands Agents Tools 0.8.8 未満の http_request ツールで、許可リストのホストに紐づけた API キーが別ホストへのリダイレクト時に X-API-Key ヘッダーで転送されてしまう CVE-2026-137930 (Bulletin ID 2026-204-AWS) が公表され、影響は API キーの漏えいに限られます。AWS News Blog は新しい AWS Amplify、共有 Kiro Crew、AWS Emulator、Lambda Web Functions などの開発者向けの発表をまとめ、日本語ブログは週刊AWS (11 月 23 日週) と、HIPAA 対応と HIPAA 準拠の違いや PHI のデータ経路を踏まえて AWS Quick を HIPAA 環境にデプロイする実装ガイドを公開しました。
 "topics":
-  - "EBS マルチ AZ ボリューム: 2 AZ への同期書き込みで RPO ゼロ、耐久性 io2 で 10 ナイン・gp3 で 6 ナイン、API 1 回でフェイルオーバー"
-  - "EBS Adaptive Volumes: 保存データ量に課金、gp3a は gp3 比最大 50% (250 GB 超)・io2a は io2 比最大 25% 削減、500 GB 超で最大 28% 安い単価、TRIM 既定有効"
-  - "ネットワーク: AWS Interconnect - last mile が AT&T で GA (99.99% SLA、MACsec、1〜100 Gbps、バージニア北部から・サンノゼは 2026 年 12 月末まで)"
+  - "EBS: マルチ AZ ボリューム (スタンバイ AZ へ同期書き込み、gp3・io2 対応)、保存データ量課金の Adaptive Volumes (gp3a は gp3 比最大 50% 削減)"
+  - "ネットワーク: AWS Interconnect - last mile が AT&T で GA (99.99% SLA、MACsec、1〜100 Gbps)"
+  - "GPU: EC2 P7-VeraRubin UltraServers / P7-Rubin GA (72 基の Rubin GPU、P6e-GB300 比で演算 2.3 倍・メモリ帯域 2.4 倍)"
+  - "Graviton5: I9g / I9ge と X9g / X9gd が GA、C9gn (最大 600 Gbps、Nitro v7) と EDA 向け X9gdz がプレビュー、EC2 M6 / M5 Pro Mac もプレビュー"
+  - "エージェント基盤: AWS Context GA (Quick からも利用可)、AWS Greenlight プレビュー、IAM・EKS のエージェント/ワークロード ID プレビュー、Bedrock Gateway とスマートルーティング"
+  - "運用・コスト: CloudWatch Omni のエージェント実験・コスト・SLO、Billing and Cost Management の無料 AI コストガバナンス"
+  - "AWS Continuum: threats・agents・Web アプリがゲート付きプレビュー、ペネトレーションテストと脅威モデリングが GA、コード脆弱性機能が OpenAI Daybreak と連携、AWS Credential Daemon プレビュー"
+  - "分析: Athena powered by DuckDB プレビュー (v3 比最大 2 倍速・50% 安)、Redshift の DuckDB 拡張と Serverless express 構成"
   - "セキュリティ速報: CVE-2026-137930 (2026-204-AWS) Strands Agents Tools 0.8.8 未満の http_request ツールでリダイレクト時に API キーが漏えい"
-  - "開発者向け: 新しい AWS Amplify、共有 Kiro Crew、AWS Emulator、Lambda Web Functions"
-  - "日本語ブログ: 週刊AWS (11 月 23 日週) で AWS WAF の API・AI エンドポイント保護、API Gateway の API Portal、ELB for Envoy GA、Transcribe Turbo、IAM Credential Broker など"
+  - "日本語ブログ: 週刊AWS (11 月 23 日週)、AWS Quick を HIPAA 対応環境にデプロイする実装ガイド"

@@ -1,0 +1,21 @@
+"date": "2026-12-02"
+"generated_at": "2026-12-02 22:02:04 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 25
+"sources":
+  - "aws_japan_blog"
+  - "aws_news_blog"
+  - "aws_security_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 5 ソースから 25 本 (What's New 11 本、日本語ブログ 9 本、News Blog 2 本、セキュリティ速報 2 本、Security Blog 1 本) で、re:Invent でのエージェント向けモデル・実行基盤・ガバナンスと、セキュリティ・コンプライアンスの発表が中心でした。モデルでは、ソフトウェアエンジニアリングとエージェント向けのオープンウェイトモデル Amazon Ergo が Bedrock で利用可能になり、AgentCore のマネージドハーネスでも amazon.ergo-1.0 として指定できるようになりました。OpenAI の Daybreak から Daybreak Red: GPT-6 Cyber と Daybreak Blue: GPT-6 Sol / GPT-6 Luna が対象顧客向けに Bedrock で提供され、AWS と OpenAI はパートナーシップ拡大として Daybreak 利用向けの AWS クレジット (総額最大 2,500 万ドル) や共同のフォワードデプロイドエンジニアリングを発表しました。Claude Managed Agents for Amazon Bedrock もプレビューとなっています。AgentCore は、Dogwood で書いたポリシーでエージェントを閉じ込めるオープンソースのサンドボックス Strands Box のランタイム対応、エージェント・フリート単位のコスト可視化と低コストな評価、Check Point Lakera Guard や Zscaler AI Guard などサードパーティのガードレールをポリシーに組み込む機能 (GA) を追加し、AWS Agent Registry は Quick・EKS・DevOps Agent のエージェントもまとめて見られるフリートビューと、リスク表示やワンクリック隔離に対応しました。セキュリティでは、AI を活用したコンプライアンスサービス AWS Assurance が一般提供となり、SOC 2、PCI DSS、NIST 800-53、FedRAMP など 15 超のフレームワーク・4,000 超のコントロールにエビデンスをマッピングし、AgentCore 上のエージェントを含む 600 超のリソースをスキャンします。AWS Continuum for software supply chain はプレビューで、悪意のあるオープンソースパッケージや MCP サーバーをインストール前にブロックし、AWS Private CA は 1 つの AWS サービスだけが証明書を要求できるサービス関連付けモードを一般提供しました。セキュリティ速報は 2 件で、postgresql-logfdw (log_fdw) 1.5 未満でファイル名の検証不備により、権限を与えられた非スーパーユーザーがログディレクトリ外のファイルを読める CVE-2026-139820 (Bulletin ID 2026-205-AWS)、Amazon Q Developer の IDE プラグインが使う Language Servers for AWS の MCP 同意チェック・コードレビューツール・シンボリックリンクのワークスペース境界に関する 5 件の脆弱性 CVE-2026-137931〜CVE-2026-137935 (2026-206-AWS) が公表され、後者は Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130) で修正済みです。日本語ブログは、共有 Kiro Crew、Kiro クライアント間のメモリ同期、Policy as Code と OpenTelemetry に対応した Kiro のエンタープライズ管理、22 の OSS で 800 件超のバグを見つけた自動推論の手法 Project C2、AWS Greenlight の仕組み、AWS Continuum の新機能、AWS Assurance、AWS と OpenAI の提携を紹介し、2026 年 12 月 2 日〜4 日に東京ビッグサイトで開催される JAPAN BUILD TOKYO 2026 の建設 DX 展への出展も告知しました。
+"topics":
+  - "モデル: Amazon Ergo (オープンウェイト) が Bedrock と AgentCore ハーネスで利用可能、OpenAI Daybreak の GPT-6 Cyber / Sol / Luna が Bedrock に、Claude Managed Agents for Amazon Bedrock プレビュー"
+  - "AWS と OpenAI の提携拡大: Daybreak 利用向け AWS クレジット (総額最大 2,500 万ドル)、共同のフォワードデプロイドエンジニアリング"
+  - "AgentCore: Strands Box 対応、エージェント・フリート単位のコスト可視化、サードパーティガードレール GA、Agent Registry のフリートビュー"
+  - "コンプライアンス: AWS Assurance GA (15 超のフレームワーク・4,000 超のコントロール、600 超のリソースをスキャン)"
+  - "セキュリティ: Continuum for software supply chain プレビュー (悪意のあるパッケージ・MCP サーバーをブロック)、Private CA のサービス関連付けモード GA"
+  - "セキュリティ速報: CVE-2026-139820 (2026-205-AWS) postgresql-logfdw 1.5 未満のパストラバーサル"
+  - "セキュリティ速報: CVE-2026-137931〜137935 (2026-206-AWS) Language Servers for AWS の MCP 同意・コマンド実行・ワークスペース境界の問題、1.81.0 で修正"
+  - "日本語ブログ: 共有 Kiro Crew、Kiro のメモリ同期とエンタープライズ管理、Project C2、Greenlight、JAPAN BUILD TOKYO 2026 出展 (12 月 2〜4 日)"
