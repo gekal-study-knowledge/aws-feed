@@ -1,0 +1,23 @@
+"entries":
+  "af61609f24014900369bdde288c1dfb1":
+    "id": "af61609f24014900369bdde288c1dfb1"
+    "title": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/"
+    "published": "2026-12-03 05:15:37"
+    "fetched": "2026-12-03 08:47:53"
+    "summary": "<p><b>Bulletin ID:</b> 2026-207-AWS<br /> <b>Publication Date:</b> 12/02/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox.</p> \n<p><b>Impacted versions:</b> &lt; 0.2.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-207-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "c8f933539eddfd0a4ce5861620e85f01":
+    "id": "c8f933539eddfd0a4ce5861620e85f01"
+    "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/"
+    "published": "2026-12-03 06:10:40"
+    "fetched": "2026-12-03 08:47:53"
+    "summary": "<p><b>Bulletin ID:</b> 2026-207-AWS<br /> <b>Publication Date:</b> 12/02/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox.</p> \n<p><b>Impacted versions:</b> &lt; 0.2.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-207-1-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "eece8ca146339ddc9c1e87bbc06ac133":
+    "id": "eece8ca146339ddc9c1e87bbc06ac133"
+    "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/"
+    "published": "2026-12-03 06:36:14"
+    "fetched": "2026-12-03 08:47:53"
+    "summary": "<p><b>Bulletin ID:</b> 2026-208-AWS<br /> <b>Publication Date:</b> 12/02/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server.</p> \n<p><b>Impacted versions:</b> &gt;= 0.0.9 AND &lt; 0.1.10</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-208-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-03 08:47:53 JST"

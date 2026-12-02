@@ -1,0 +1,9 @@
+"entries":
+  "4c79197dfead7e3ae1d165bb027a867f":
+    "id": "4c79197dfead7e3ae1d165bb027a867f"
+    "title": "AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援"
+    "link": "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/"
+    "published": "2026-12-03 03:09:14"
+    "fetched": "2026-12-03 08:47:52"
+    "summary": "AWS と Anthropic は、協業の拡大を発表しました。AWS AI Factories により、Amazon Bedrock を通じて Claude モデルをお客様自身のデータセンター内で初めて利用できるようになりました。データ主権や規制要件に対応しながら、オンプレミスで推論を実行できます。また、プレビュー版として提供が始まった Claude Managed Agents for Amazon Bedrock では、AWS のセキュリティおよび制御機能の下でエージェントを構築できます。Claude のオンプレミス導入を検討する Akbank、Forlex、Petrobras の声も紹介します。"
+"last_updated": "2026-12-03 08:47:52 JST"
