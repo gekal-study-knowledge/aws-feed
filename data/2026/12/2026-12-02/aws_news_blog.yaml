@@ -1,0 +1,16 @@
+"entries":
+  "789bbd25ca53e9d28f8301e098d9559d":
+    "id": "789bbd25ca53e9d28f8301e098d9559d"
+    "title": "AWS builds for more ambitious agents"
+    "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    "published": "2026-12-02 02:52:24"
+    "fetched": "2026-12-02 10:03:52"
+    "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control."
+  "8accb5b73cb954bb4cd2d4fafed536c1":
+    "id": "8accb5b73cb954bb4cd2d4fafed536c1"
+    "title": "AWS is making a higher standard of security possible"
+    "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+    "published": "2026-12-02 01:32:44"
+    "fetched": "2026-12-02 10:03:52"
+    "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security."
+"last_updated": "2026-12-02 10:03:52 JST"

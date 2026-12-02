@@ -6,4 +6,11 @@
     "published": "2026-12-01 13:57:21"
     "fetched": "2026-12-01 14:27:43"
     "summary": "AWS WAF が API と AI エンドポイントの検出と保護に対応、AWS WAF が新しい料金体系を発表、Amazon API Gateway が API Portal を発表、Elastic Load Balancing for Envoy が GA、Amazon Transcribe Turbo (Preview)、AWS Backup がオンプレミスのワークロードの保護に対応、AWS IAM Credential Broker (Preview)、AWS Certificate Manager が Essentials と Pro のプランを発表など"
-"last_updated": "2026-12-01 14:27:43 JST"
+  "a6cbb7d18f60e190164b09759778fb07":
+    "id": "a6cbb7d18f60e190164b09759778fb07"
+    "title": "AWS Quick で HIPAA 対応の環境に AI をデプロイする"
+    "link": "https://aws.amazon.com/jp/blogs/news/deploy-ai-in-a-hipaa-eligible-environment-with-amazon-quick/"
+    "published": "2026-12-01 16:20:20"
+    "fetched": "2026-12-02 10:03:53"
+    "summary": "AWS Quick は HIPAA 対応のサービスですが、それだけで環境が HIPAA に準拠するわけではありません。本記事では、HIPAA 対応と HIPAA 準拠の違い、PHI が通る非構造化・構造化の 2 つのデータ経路、後から変更できない設定、エージェンティック AI のセキュリティ原則に沿ったベストプラクティスと実装ガイドを、架空の健康保険会社の例とともに紹介します。"
+"last_updated": "2026-12-02 10:03:53 JST"
