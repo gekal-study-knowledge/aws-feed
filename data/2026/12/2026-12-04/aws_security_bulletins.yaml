@@ -1,0 +1,9 @@
+"entries":
+  "5b235068f17d6c613de6a6dee68c48d8":
+    "id": "5b235068f17d6c613de6a6dee68c48d8"
+    "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/"
+    "published": "2026-12-04 07:14:57"
+    "fetched": "2026-12-04 08:31:40"
+    "summary": "<p><b>Bulletin ID:</b> 2026-209-AWS<br /> <b>Publication Date:</b> 12/03/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected.</p> \n<p><b>Impacted versions:</b> &lt; &lt; 0.9.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-209-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-04 08:31:40 JST"
