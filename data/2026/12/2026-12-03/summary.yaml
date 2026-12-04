@@ -1,18 +1,23 @@
 "date": "2026-12-03"
-"generated_at": "2026-12-03 22:01:16 JST"
+"generated_at": "2026-12-04 22:02:09 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 7
+"article_count": 14
 "sources":
   - "aws_japan_blog"
   - "aws_news_blog"
+  - "aws_security_blog"
   - "aws_security_bulletins"
   - "aws_whats_new"
 "overview": |
-  この日は 4 ソースから 7 本 (セキュリティ速報 3 本、What's New 2 本、日本語ブログ 1 本、News Blog 1 本) で、re:Invent の続報としてデータベースと運用エージェントの発表、およびエージェント関連ツールのセキュリティ速報がありました。セキュリティ速報では、macOS 版 Strands Box のプライベート状態保護がパスを文字列として比較していたため、別表記のパスで重なるファイルシステム許可が通り、サンドボックス内のワークロードを制御するローカルの攻撃者が呼び出しユーザーとしてサンドボックス外でコードを実行できるおそれがある CVE-2026-141517 (Bulletin ID 2026-207-AWS、影響バージョン 0.2.0 未満) が公表され、同じ内容の訂正版 (CORRECTION) も再掲されました。また AWS HealthOmics MCP Server のワークフロー lint ツールが、lint 対象のワークフローバンドル内の Python ファイルを linter の代わりに読み込み、細工したバンドルを渡した攻撃者が MCP サーバーの実行ユーザーとして任意のコードを実行できるおそれがある CVE-2026-142134 (2026-208-AWS、影響バージョン 0.0.9 以上 0.1.10 未満) も公表されました。What's New では、Aurora PostgreSQL のデータベースブランチ (プレビュー) で開発者や AI コーディングエージェント、プルリクエストごとに本番データベースの隔離されたブランチを作ってマイグレーションを検証できるようになり、AWS Ops Agent (旧 DevOps Agent) のコード変更リスク分析が一般提供となって、学習したコード依存関係とアプリケーショントポロジーを使い、デプロイ前に本番リスクや監視メトリクス・アラームへの影響を確認できます。News Blog は DuckDB 搭載の Athena、Aurora PostgreSQL と S3 Tables の統合、新しい Aurora 機能、AWS Context など、エージェントがデータを活用するための発表をまとめ、日本語ブログは AWS と Anthropic のパートナーシップ拡大として、AWS AI Factories で Claude を顧客自身のデータセンター内で利用できるようになったことと Claude Managed Agents for Amazon Bedrock のプレビューを、Akbank、Forlex、Petrobras の声とともに紹介しました。
+  この日は 5 ソースから 14 本 (日本語ブログ 6 本、セキュリティ速報 3 本、What's New 3 本、News Blog 1 本、Security Blog 1 本) で、ポスト量子暗号の記事が Security Blog と日本語ブログに重複しているため実質 13 本でした。re:Invent の続報としてデータベースと運用エージェントの発表、およびエージェント関連ツールのセキュリティ速報がありました。セキュリティ速報では、macOS 版 Strands Box のプライベート状態保護がパスを文字列として比較していたため、別表記のパスで重なるファイルシステム許可が通り、サンドボックス内のワークロードを制御するローカルの攻撃者が呼び出しユーザーとしてサンドボックス外でコードを実行できるおそれがある CVE-2026-141517 (Bulletin ID 2026-207-AWS、影響バージョン 0.2.0 未満) が公表され、同じ内容の訂正版 (CORRECTION) も再掲されました。また AWS HealthOmics MCP Server のワークフロー lint ツールが、lint 対象のワークフローバンドル内の Python ファイルを linter の代わりに読み込み、細工したバンドルを渡した攻撃者が MCP サーバーの実行ユーザーとして任意のコードを実行できるおそれがある CVE-2026-142134 (2026-208-AWS、影響バージョン 0.0.9 以上 0.1.10 未満) も公表されました。What's New では、Aurora PostgreSQL のデータベースブランチ (プレビュー) で開発者や AI コーディングエージェント、プルリクエストごとに本番データベースの隔離されたブランチを作ってマイグレーションを検証できるようになり、AWS Ops Agent (旧 DevOps Agent) のコード変更リスク分析が一般提供となって、学習したコード依存関係とアプリケーショントポロジーを使い、デプロイ前に本番リスクや監視メトリクス・アラームへの影響を確認できます。さらに AWS Cloud WAN が Policy Dry Run に対応し、コアネットワークポリシーの変更を適用前に、全セグメント・ネットワーク機能グループ・エッジロケーションで現在のルートと比較して、各ルートを追加・削除・変更・変更なしに分類し、重複ルートも指摘できるようになりました (AWS Ops Agent for networking を使うとリージョン・アタッチメント・ルート単位の影響サマリーも得られます)。Security Blog と日本語ブログは、企業にポスト量子暗号 (PQC) の導入を促す米国家安全保障局 (NSA) の新しいガイダンスへの支持を表明し、AWS の API エンドポイントの大多数がすでに PQC に対応していること、残りの移行完了に向けて計画を加速していることを伝えました。News Blog は DuckDB 搭載の Athena、Aurora PostgreSQL と S3 Tables の統合、新しい Aurora 機能、AWS Context など、エージェントがデータを活用するための発表をまとめました。日本語ブログはほかに、AWS と Anthropic のパートナーシップ拡大として AWS AI Factories で Claude を顧客自身のデータセンター内で利用できるようになったことと Claude Managed Agents for Amazon Bedrock のプレビュー、ソフトウェアエンジニアリングとエージェントワークフロー向けのオープンウェイトモデル Amazon Ergo が Kiro の有料プランで実験的モデルとして使えるようになったこと (400 トークン/秒超、100 万トークンのコンテキスト、クレジット乗数 1.2 倍)、KDDI が Ponta パスの商用開発で AI-DLC を実践して API 17 本を 5 営業日で開発した事例、re:Invent でのエージェント向け発表とセキュリティ関連の発表の紹介記事を掲載しました。
 "topics":
   - "セキュリティ速報: CVE-2026-141517 (2026-207-AWS) macOS 版 Strands Box のパス同値性の問題でサンドボックス外のコード実行のおそれ、0.2.0 未満が影響 (訂正版も掲載)"
   - "セキュリティ速報: CVE-2026-142134 (2026-208-AWS) AWS HealthOmics MCP Server の lint ツールで任意コード実行のおそれ、0.0.9 以上 0.1.10 未満が影響"
   - "Aurora PostgreSQL: データベースブランチ (プレビュー) で本番データの隔離ブランチによるマイグレーション検証"
   - "AWS Ops Agent: コード変更リスク分析が GA、デプロイ前に本番リスクを確認"
+  - "AWS Cloud WAN: Policy Dry Run でコアネットワークポリシー変更のルート影響を適用前に確認"
+  - "セキュリティ: NSA のポスト量子暗号ガイダンスを支持、API エンドポイントの大多数が PQC 対応済み"
   - "News Blog: DuckDB 搭載 Athena、Aurora と S3 Tables の統合、AWS Context などエージェント向けデータ活用"
   - "日本語ブログ: AWS と Anthropic の提携拡大 (AI Factories で Claude をオンプレミス推論、Claude Managed Agents プレビュー)"
+  - "Kiro: オープンウェイトモデル Amazon Ergo が有料プランで実験的に利用可能 (100 万トークン、クレジット乗数 1.2 倍)"
+  - "事例: KDDI が Ponta パスの開発で AI-DLC を実践し API 17 本を 5 営業日で開発"
