@@ -1,0 +1,16 @@
+"entries":
+  "31bd4509392f2b69b1c86a0c55121d10":
+    "id": "31bd4509392f2b69b1c86a0c55121d10"
+    "title": "AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築"
+    "link": "https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/"
+    "published": "2026-12-04 15:24:34"
+    "fetched": "2026-12-04 21:47:26"
+    "summary": "Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]"
+  "e1350dd8d998dc7efbe10f092cbb84b3":
+    "id": "e1350dd8d998dc7efbe10f092cbb84b3"
+    "title": "AWS DevOps Agent から AWS Ops Agent への進化"
+    "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/"
+    "published": "2026-12-04 13:41:31"
+    "fetched": "2026-12-04 21:47:26"
+    "summary": "AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。本ブログでは、ネットワーク・FinOps・AI ワークロード運用の専門機能と Well-Architected optimization との連携、コード変更のリスク分析やチームをまたいだインシデント対応、メモリの追加・変更や過去の調査のリプレイといった新機能を紹介します。"
+"last_updated": "2026-12-04 21:47:26 JST"
