@@ -1,0 +1,9 @@
+"entries":
+  "04d6981231903d70ae9a675182d3e631":
+    "id": "04d6981231903d70ae9a675182d3e631"
+    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
+    "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    "published": "2026-12-05 00:47:36"
+    "fetched": "2026-12-05 06:20:28"
+    "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
+"last_updated": "2026-12-05 06:20:28 JST"

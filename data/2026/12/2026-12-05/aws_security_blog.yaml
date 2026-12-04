@@ -1,0 +1,9 @@
+"entries":
+  "fc24f254be4c760bc53dfe511868e126":
+    "id": "fc24f254be4c760bc53dfe511868e126"
+    "title": "AWS IAM now gives each AI agent and workload its own identity (preview)"
+    "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"
+    "published": "2026-12-05 03:03:27"
+    "fetched": "2026-12-05 06:20:27"
+    "summary": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]"
+"last_updated": "2026-12-05 06:20:27 JST"
