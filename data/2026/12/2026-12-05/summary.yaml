@@ -1,0 +1,14 @@
+"date": "2026-12-05"
+"generated_at": "2026-12-05 08:07:37 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 3
+"sources":
+  - "aws_japan_blog"
+  - "aws_machine_learning_blog"
+  - "aws_security_blog"
+"overview": |
+  この日は 3 ソースから 3 本 (日本語ブログ 1 本、Machine Learning Blog 1 本、Security Blog 1 本) で、AI システムを狙う攻撃の実態と、AI エージェントの ID 管理・利用状況の可視化が話題でした。日本語ブログでは、AWS のバイスプレジデント兼 CISO の Amy Herzog が、グローバルなハニーポットネットワーク MadPot の調査結果をもとに、AI システムが脅威アクターの標的として最も急速に増えていることを報告しました。2026 年第 1 四半期から第 3 四半期にかけて AI システムの既知の脆弱性を悪用する試みは約 800% 増加し、AI エージェントが 12.7 分で 94 のアクションから成る侵入を試みた事例や、MCP サーバーに悪意のある指示を仕込む手法が取り上げられ、AI インフラストラクチャの強化を含む防御のための 5 つのステップも示されました。Security Blog では、AI エージェントを含む個々のワークロードに AWS Identity and Access Management (IAM) 固有の ID を持たせる IAM agent and workload identity がプレビューで紹介され、組織全体で ID を一元管理し、AWS Security Token Service (STS) が短期間の認証情報を発行する前にワークロードの情報を検証するしくみを説明しました。Machine Learning Blog では、AWS Quick と Kiro の利用者・利用量・エージェント時間の配分を記録するネイティブの使用状況データセットを取り上げ、4 つのデータセットのセットアップ、自然言語での問い合わせ、閲覧権限の制御、Kiro や組織のデータによる拡張の方法を解説しました。
+"topics":
+  - "セキュリティ調査: MadPot の観測で AI システムの既知の脆弱性を狙う悪用試行が 2026 年 Q1〜Q3 に約 800% 増加、12.7 分で 94 アクションの侵入事例や MCP サーバーへの悪意ある指示の埋め込みを紹介 (防御の 5 ステップも)"
+  - "ID 管理: IAM agent and workload identity (プレビュー) で AI エージェントなど各ワークロードに固有の ID、STS が短期認証情報の発行前にワークロードを検証"
+  - "利用状況の可視化: AWS Quick と Kiro の使用状況データセット 4 種のセットアップ、自然言語での分析、閲覧権限の制御、Kiro・組織データによる拡張"
