@@ -6,4 +6,11 @@
     "published": "2026-12-05 03:03:27"
     "fetched": "2026-12-05 06:20:27"
     "summary": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]"
-"last_updated": "2026-12-05 06:20:27 JST"
+  "bfd662ffa85e2f0c381afad43ea6cd2b":
+    "id": "bfd662ffa85e2f0c381afad43ea6cd2b"
+    "title": "Introducing AWS Credential Daemon"
+    "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"
+    "published": "2026-12-05 06:57:05"
+    "fetched": "2026-12-05 12:18:08"
+    "summary": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re […]"
+"last_updated": "2026-12-05 12:18:08 JST"
