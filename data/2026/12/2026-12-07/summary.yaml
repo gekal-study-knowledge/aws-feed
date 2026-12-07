@@ -1,0 +1,13 @@
+"date": "2026-12-07"
+"generated_at": "2026-12-07 22:01:11 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "aws_japan_blog"
+"overview": |
+  この日は AWS 日本語ブログの 4 本で、AI エージェント時代の認証情報管理に関する記事が 2 本ありました。AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」がプレビューで登場し、AI エージェントを含む各ワークロードに一意のアイデンティティを付与できるようになりました。AWS STS が Amazon EKS などから受け取った構成証明情報を検証したうえで有効期間の短い認証情報を発行するため、長期間有効なシークレットを置き換えられます。記事ではプロバイダー、テンプレート、構成証明ポリシーの仕組みと、Amazon S3 へのアクセス、SaaS API への接続、相互 TLS によるオンプレミスのサービスへの接続という 3 つのアーキテクチャ例を解説しています。もう 1 本はオープンソースの AWS Credential Daemon (credsd) の紹介で、開発者のワークステーションの平文ファイルに置かれた認証情報をローカルの AI コーディングエージェントが引き継ぐリスクに対し、サインイン方法を変えずに認証情報をハードウェアで保護し、短期間有効なセッションを払い出します。プレビュー中の AWS CLI 統合機能による移行手順と、Strands Box と組み合わせて AI エージェントを安全に実行する方法も説明されています。ほかに、AWS DevOps Agent の 2026 年 11 月の月次まとめ (AWS GovCloud (US-West) での提供など) と、週刊生成AI with AWS の re:Invent 2026 特別号 part 1 (国内事例を含むブログ 28 件、Amazon Ergo の Amazon Bedrock 提供開始や Claude Managed Agents for Amazon Bedrock を含むアップデート 71 件) が掲載されました。
+"topics":
+  - "IAM (プレビュー): IAM エージェントおよびワークロードアイデンティティ。STS が構成証明を検証して短期認証情報を発行し、長期シークレットを置き換え"
+  - "セキュリティ: オープンソースの AWS Credential Daemon (credsd) で開発端末の認証情報をハードウェア保護、AWS CLI 統合はプレビュー、Strands Box との組み合わせ"
+  - "AWS DevOps Agent: 2026 年 11 月の月次まとめ (AWS GovCloud (US-West) での提供など)"
+  - "週刊生成AI with AWS: re:Invent 2026 特別号 part 1 (ブログ 28 件、Amazon Ergo の Bedrock 提供開始、AWS Ops Agent、AWS Continuum、Claude Managed Agents for Amazon Bedrock などアップデート 71 件)"
