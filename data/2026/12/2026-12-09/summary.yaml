@@ -1,0 +1,20 @@
+"date": "2026-12-09"
+"generated_at": "2026-12-09 08:09:38 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 10
+"sources":
+  - "aws_machine_learning_blog"
+  - "aws_security_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 4 ソースから 10 本 (Machine Learning Blog 4 本、What's New 3 本、Security Blog 2 本、セキュリティ速報 1 本) で、エージェントと推論基盤、コンプライアンス、データベースの話題が中心でした。Machine Learning Blog では、Odyssey が AWS Forward Deployed Engineering と組んでリアルタイムのワールドモデル推論を NVIDIA H100 から Amazon EC2 P6-B200 インスタンスの NVIDIA B200 へ移行し、Hopper に対する Blackwell の速度向上を 1.6 倍から 2.1 倍まで引き上げた取り組みを紹介しました。Amazon Transcribe には同期の文字起こし API である TranscribeAudio が加わり、音声ファイル全体を 1 回のリクエストで送って数秒で全文を 1 つのレスポンスとして受け取れるようになり、バッチ並みの精度のままジョブの開始や状態のポーリング、ストリーミング接続の管理が不要になりました。Strands Box は Amazon Bedrock AgentCore ランタイムで動くようになり、ローカルでも本番でも同じポリシー管理されたサンドボックスでエージェントを動かせるとして、AgentCore CLI での構築、ローカルでの検証、ゲートウェイ経由での GitHub ツールの追加、ランタイムへのデプロイを、エージェントにツールの認証情報を持たせないまま行う流れを解説しています。CentralSquare Technologies の事例では、Kiro と Claude Code (Amazon Bedrock の Anthropic Claude モデル) を使って AI 駆動開発ライフサイクル (AI-DLC) を 5 回のハンズオンワークショップで実践した方法と、うまく当てはまらなかった領域が共有されました。Security Blog は、前日に What's New でも伝えられた AWS Organizations の OTP 検証を改めて取り上げ、あわせて 2026 年の ISO 9001:2015・27001:2022・27017:2015・27018:2019・27701:2019・20000-1:2018・22301:2019 と CSA STAR の Cloud Controls Matrix v4.0 について、対象サービスを 2 つ追加した監査を指摘なしで完了し、EY CertifyPoint が 2026 年 8 月 24 日に証明書を再発行したことを伝えました。セキュリティ速報では、Aspire.Hosting.AWS .NET パッケージの CDK スタックのプロビジョニングに関する CVE-2026-146623 (2026-210-AWS) が公開され、CDK ブートストラップ資産の S3 バケットの所有者を検証していないため、認証されていないリモートの第三者が Lambda のデプロイパッケージやネストされた CloudFormation テンプレートを読み取り、CloudFormation がデプロイする Lambda コードやネストテンプレートを置き換えられるおそれがあるとしています (13.3.0 以上 13.7.4 未満が影響)。What's New では、Amazon Connect Customer が顧客メールとその添付ファイルから重要な情報を自動で抽出できるようになり、新しい Information Extraction フローブロックが意図・感情・言語を判別して注文 ID や申込番号などの指定した値を取り出し、緊急の依頼を優先したり適切なチームへ振り分けたりできます。データベースでは、Amazon RDS for MySQL の Amazon RDS Extended Support のマイナーバージョン 5.7.44-rds.20261202 と 8.0.46-rds.20261202 が公開され、Amazon Aurora PostgreSQL 互換エディション 19.0 が RDS Database Preview Environment で評価できるようになりました。このプレビューは pg_textsearch 拡張とデータグループに対応し、BM25 による全文のランキングと pgvector の意味的な類似度を SQL で組み合わせたハイブリッド検索を RAG などに使えるほか、データグループではテナントごとに別の AWS KMS キーで暗号化し、個別に復元したり数秒で別クラスターへ移したりできます。
+"topics":
+  - "モデル推論: Odyssey がリアルタイムのワールドモデル推論を H100 から EC2 P6-B200 (B200) へ移行し、Hopper 比の速度向上を 1.6 倍から 2.1 倍に (AWS Forward Deployed Engineering と協業)"
+  - "音声: Amazon Transcribe に同期 API の TranscribeAudio (音声ファイルを 1 リクエストで送り数秒で全文、ジョブ管理やポーリング・ストリーミング接続が不要)"
+  - "エージェント: Strands Box が Amazon Bedrock AgentCore ランタイムに対応、ローカルと本番で同じポリシー管理のサンドボックス、ツールの認証情報をエージェントに持たせない構成"
+  - "AI 駆動開発: CentralSquare が Kiro と Claude Code (Bedrock の Claude モデル) で AI-DLC を 5 回のワークショップで実践、合わなかった領域も共有"
+  - "セキュリティ・コンプライアンス: AWS Organizations の招待受諾の OTP 検証 (前日の What's New と同内容)、2026 年の ISO 各規格と CSA STAR CCM v4.0 を 2 サービス追加で指摘なし再発行 (EY CertifyPoint、2026-08-24)"
+  - "セキュリティ速報: CVE-2026-146623 (2026-210-AWS) Aspire.Hosting.AWS .NET パッケージで CDK ブートストラップ資産の S3 バケットの所有者が未検証、13.3.0 以上 13.7.4 未満が影響"
+  - "Amazon Connect Customer: 顧客メールと添付ファイルからの情報抽出 (Information Extraction フローブロックで意図・感情・言語と指定した値を抽出し優先度付けと振り分け)"
+  - "データベース: RDS for MySQL の Extended Support マイナーバージョン (5.7.44-rds.20261202 / 8.0.46-rds.20261202)、Aurora PostgreSQL 19.0 が RDS Database Preview Environment で評価可能 (pg_textsearch の BM25 と pgvector のハイブリッド検索、テナントごとの KMS キーを使うデータグループ)"
