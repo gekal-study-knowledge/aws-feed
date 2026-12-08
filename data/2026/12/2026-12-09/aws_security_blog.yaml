@@ -1,0 +1,16 @@
+"entries":
+  "8fbc53407348571d269aa32216c6b208":
+    "id": "8fbc53407348571d269aa32216c6b208"
+    "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations"
+    "link": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/"
+    "published": "2026-12-09 06:36:32"
+    "fetched": "2026-12-09 08:01:07"
+    "summary": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these […]"
+  "7277bce18c5783ab4f6598adcad30d70":
+    "id": "7277bce18c5783ab4f6598adcad30d70"
+    "title": "2026 ISO and CSA STAR certificates now available with two additional services"
+    "link": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/"
+    "published": "2026-12-09 02:14:13"
+    "fetched": "2026-12-09 08:01:07"
+    "summary": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]"
+"last_updated": "2026-12-09 08:01:07 JST"

@@ -1,0 +1,30 @@
+"entries":
+  "a42215f1cce75a1927d9023ef7dcab26":
+    "id": "a42215f1cce75a1927d9023ef7dcab26"
+    "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+    "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+    "published": "2026-12-09 06:36:23"
+    "fetched": "2026-12-09 08:01:09"
+    "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x."
+  "eebeb41e1cd37ad629d6296591265f09":
+    "id": "eebeb41e1cd37ad629d6296591265f09"
+    "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
+    "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+    "published": "2026-12-09 06:31:51"
+    "fetched": "2026-12-09 08:01:09"
+    "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage."
+  "d89a68b7d5ae32da049c7f4502384a7e":
+    "id": "d89a68b7d5ae32da049c7f4502384a7e"
+    "title": "How CentralSquare builds and tests software with AI-driven development"
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+    "published": "2026-12-09 04:52:51"
+    "fetched": "2026-12-09 08:01:09"
+    "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit."
+  "95c22d26a3e1d2a51989e0d84dc25393":
+    "id": "95c22d26a3e1d2a51989e0d84dc25393"
+    "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"
+    "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+    "published": "2026-12-09 04:17:05"
+    "fetched": "2026-12-09 08:01:09"
+    "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials."
+"last_updated": "2026-12-09 08:01:09 JST"
