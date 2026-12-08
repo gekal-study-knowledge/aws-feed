@@ -1,13 +1,22 @@
 "date": "2026-12-07"
-"generated_at": "2026-12-07 22:01:11 JST"
+"generated_at": "2026-12-08 22:02:19 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 4
+"article_count": 13
 "sources":
+  - "aws_architecture_blog"
   - "aws_japan_blog"
+  - "aws_whats_new"
 "overview": |
-  この日は AWS 日本語ブログの 4 本で、AI エージェント時代の認証情報管理に関する記事が 2 本ありました。AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」がプレビューで登場し、AI エージェントを含む各ワークロードに一意のアイデンティティを付与できるようになりました。AWS STS が Amazon EKS などから受け取った構成証明情報を検証したうえで有効期間の短い認証情報を発行するため、長期間有効なシークレットを置き換えられます。記事ではプロバイダー、テンプレート、構成証明ポリシーの仕組みと、Amazon S3 へのアクセス、SaaS API への接続、相互 TLS によるオンプレミスのサービスへの接続という 3 つのアーキテクチャ例を解説しています。もう 1 本はオープンソースの AWS Credential Daemon (credsd) の紹介で、開発者のワークステーションの平文ファイルに置かれた認証情報をローカルの AI コーディングエージェントが引き継ぐリスクに対し、サインイン方法を変えずに認証情報をハードウェアで保護し、短期間有効なセッションを払い出します。プレビュー中の AWS CLI 統合機能による移行手順と、Strands Box と組み合わせて AI エージェントを安全に実行する方法も説明されています。ほかに、AWS DevOps Agent の 2026 年 11 月の月次まとめ (AWS GovCloud (US-West) での提供など) と、週刊生成AI with AWS の re:Invent 2026 特別号 part 1 (国内事例を含むブログ 28 件、Amazon Ergo の Amazon Bedrock 提供開始や Claude Managed Agents for Amazon Bedrock を含むアップデート 71 件) が掲載されました。
+  この日は 3 ソースから 13 本 (AWS 日本語ブログ 5 本、What's New 7 本、Architecture Blog 1 本) で、AI エージェント時代の認証情報管理に関する記事が 2 本ありました。AWS IAM の新機能「IAM エージェントおよびワークロードアイデンティティ」がプレビューで登場し、AI エージェントを含む各ワークロードに一意のアイデンティティを付与できるようになりました。AWS STS が Amazon EKS などから受け取った構成証明情報を検証したうえで有効期間の短い認証情報を発行するため、長期間有効なシークレットを置き換えられます。記事ではプロバイダー、テンプレート、構成証明ポリシーの仕組みと、Amazon S3 へのアクセス、SaaS API への接続、相互 TLS によるオンプレミスのサービスへの接続という 3 つのアーキテクチャ例を解説しています。もう 1 本はオープンソースの AWS Credential Daemon (credsd) の紹介で、開発者のワークステーションの平文ファイルに置かれた認証情報をローカルの AI コーディングエージェントが引き継ぐリスクに対し、サインイン方法を変えずに認証情報をハードウェアで保護し、短期間有効なセッションを払い出します。プレビュー中の AWS CLI 統合機能による移行手順と、Strands Box と組み合わせて AI エージェントを安全に実行する方法も説明されています。ほかに、AWS DevOps Agent の 2026 年 11 月の月次まとめ (AWS GovCloud (US-West) での提供など)、週刊生成AI with AWS の re:Invent 2026 特別号 part 1 (国内事例を含むブログ 28 件、Amazon Ergo の Amazon Bedrock 提供開始や Claude Managed Agents for Amazon Bedrock を含むアップデート 71 件)、週刊AWS の re:Invent 2026 特別号 part 2 が掲載されました。What's New では、Claude Sonnet 5.5 が Amazon Bedrock の日本国内クロスリージョン推論に対応し、アジアパシフィック (東京) と (大阪) の顧客がデータを国内に留めたまま利用できるようになりました。Amazon Connect Customer は最大 5 言語の会話分析 (発話ターンごとに言語を自動検出) と、セルフサービス体験向けのリアルタイム会話分析 (通話中の顧客感情など) に対応しました。AWS IoT Core は IoT 認証情報プロバイダーでカスタムドメイン名を含む設定可能なエンドポイントを使えるようになり、Amazon EC2 High Memory U7in-16TB (u7in-16tb.224xlarge) がアジアパシフィック (ニュージーランド) リージョンで、ElastiCache for Valkey の耐久性機能が AWS European Sovereign Cloud (ドイツ) リージョンで利用可能になりました。AWS Free Tier には、AWS Amplify でのフルスタック Web アプリのデプロイと Amazon DynamoDB でのテーブル作成という、クレジットを獲得できる 2 つの新しいアクティビティが追加されています。Architecture Blog では、手作りの Kafka コンシューマーループを Amazon MSK と AWS Lambda に移し、ポーリング、作業の取得、リトライ、デッドレター処理を設定で賄う方法が紹介されました。
 "topics":
   - "IAM (プレビュー): IAM エージェントおよびワークロードアイデンティティ。STS が構成証明を検証して短期認証情報を発行し、長期シークレットを置き換え"
   - "セキュリティ: オープンソースの AWS Credential Daemon (credsd) で開発端末の認証情報をハードウェア保護、AWS CLI 統合はプレビュー、Strands Box との組み合わせ"
+  - "Amazon Bedrock: Claude Sonnet 5.5 が日本国内クロスリージョン推論 (東京・大阪) に対応"
+  - "Amazon Connect Customer: 最大 5 言語の会話分析、セルフサービス向けリアルタイム会話分析"
+  - "AWS IoT Core: IoT 認証情報プロバイダーでカスタムドメイン名に対応"
+  - "リージョン展開: EC2 U7in-16TB がアジアパシフィック (ニュージーランド)、ElastiCache for Valkey の耐久性機能が AWS European Sovereign Cloud (ドイツ)"
+  - "AWS Free Tier: Amplify と DynamoDB の 2 アクティビティでクレジット獲得が可能に"
+  - "アーキテクチャ: Kafka コンシューマーループを Amazon MSK + AWS Lambda に置き換え"
   - "AWS DevOps Agent: 2026 年 11 月の月次まとめ (AWS GovCloud (US-West) での提供など)"
   - "週刊生成AI with AWS: re:Invent 2026 特別号 part 1 (ブログ 28 件、Amazon Ergo の Bedrock 提供開始、AWS Ops Agent、AWS Continuum、Claude Managed Agents for Amazon Bedrock などアップデート 71 件)"
+  - "週刊AWS: re:Invent 2026 特別号 part 2"

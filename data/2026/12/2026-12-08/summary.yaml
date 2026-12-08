@@ -1,0 +1,26 @@
+"date": "2026-12-08"
+"generated_at": "2026-12-08 22:02:19 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 46
+"sources":
+  - "aws_architecture_blog"
+  - "aws_compute_blog"
+  - "aws_japan_blog"
+  - "aws_machine_learning_blog"
+  - "aws_security_blog"
+  - "aws_whats_new"
+"overview": |
+  この日は 6 ソースから 46 本 (Machine Learning Blog 20 本、AWS 日本語ブログ 9 本、What's New 8 本、Architecture Blog 4 本、Compute Blog 3 本、Security Blog 2 本) で、Amazon Bedrock AgentCore と AWS Quick を中心とするエージェント関連の記事が大半を占めました。What's New では、Amazon Bedrock の新しいコンソールが登場し、bedrock-runtime エンドポイント向けに再設計されたうえで組織全体での生成 AI アプリの構築・ガバナンス・拡張を支援します。Web Search on Amazon Bedrock は、Bedrock 上のすべての OpenAI GPT フロンティアモデルで bedrock-runtime エンドポイントから使えるようになりました。AWS HealthOmics はラン出力のカスタム S3 プレフィックス、実行時の Nextflow 設定 (プライベートワークフロー)、S3 上の JSON ファイルによるラン パラメータの参照指定 (最大 60,000 個の S3 URI、合計 100 MiB) に対応しました。ほかに AWS Quick の組織全体の利用状況データセット、オハイオ州コロンバス近郊の Edged データセンターでの AWS Direct Connect の新ロケーション (オハイオ州で 2 か所目)、Amazon MSK Express ブローカーでの Apache Kafka DeleteRecords API のサポートが発表されています。セキュリティでは、harvest now, decrypt later の脅威に備えて AWS KMS の ML-KEM キーと新しい Encapsulate / Decapsulate API で共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法が英語と日本語の両ブログで紹介されました。Splunk SecOps on AWS の紹介、AWS Security Hub の Azure 統合で Microsoft Entra ID から Amazon S3 に至るクラウドをまたぐラテラルムーブメントを検出する記事もあります。Machine Learning Blog では、AgentCore によるエージェント間のセマンティックメモリ共有、AgentCore Gateway による複数サービス認証の単一 MCP エンドポイントへの統合、Policy in AgentCore と Bedrock Guardrails によるコンテンツ安全性の強制、ElastiCache を使った多層キャッシュ、AgentCore RL Toolkit による強化学習といった技術記事に加え、Carbon Arc (パイプライン導入を中央値 59 日から約 2.5 時間に短縮)、Telia、Nasuni、CNX (76 TB の文書を扱うアシスタント Dwight)、Commonwealth Bank of Australia (CommDataIQ) の事例が並びました。AWS Quick については、エージェントを動かす agentic OS の仕組み、Microsoft Copilot エージェントの移行、ダッシュボードとデータセットとエージェントを 1 つの会話に統合する構成が解説されています。SageMaker HyperPod EKS の学習・デプロイ・オブザーバビリティ機能の SageMaker Studio への統合、SageMaker AI での SGLang プレフィックスキャッシュによるプロンプトキャッシュも取り上げられました。Architecture Blog と Compute Blog では、トルコの PII を国内に留める「Istanbul Bridge Pattern」(AWS Local Zone を PII ファイアウォールとして使う)、Meltwater の Graviton4 (I8ge) 移行で 2 倍超の性能、Bajaj General Insurance の OpenSearch Service によるログ検索、IBM が 200 超のアカウントで IAM アクセスキー管理の準拠率を 26 日で 49.3% から 100% にした事例、EC2 ENI の強制デタッチによるステートフルなノード復旧、Outposts とステートフルファイアウォールの非対称ルーティング対策、モバイルアプリの完全性を API 層で検証する構成が紹介されました。日本語ブログでは、Transit Gateway と Cloud WAN の 1:1 NAT (Regional Private NAT Gateway との統合で重複 CIDR に対応)、Rapidus の半導体設計環境、ワン・オー・ワンの AgentCore Runtime 活用事例、AWS Quick と Bedrock ナレッジベースによる RAG の ACL リアルタイム適用、Smartsheet MCP Server の活用、時系列基盤モデル Chronos-3、月刊 AWS 製造 12 月号が掲載されました。
+"topics":
+  - "Amazon Bedrock: 新しいコンソール (bedrock-runtime 向けに再設計)、Web Search が OpenAI GPT モデルの bedrock-runtime エンドポイントで利用可能に"
+  - "AWS HealthOmics: ラン出力のカスタム S3 プレフィックス、実行時 Nextflow 設定、ラン パラメータ最大 60,000 個 (100 MiB)"
+  - "AWS Quick: 組織全体の利用状況データセット、agentic OS の解説、Copilot エージェントの移行、ダッシュボード・データセット・エージェントの統合"
+  - "ネットワーク: Direct Connect の新ロケーション (オハイオ州コロンバス近郊、州内 2 か所目)、Transit Gateway / Cloud WAN の 1:1 NAT"
+  - "Amazon MSK: Express ブローカーが DeleteRecords API に対応"
+  - "セキュリティ: AWS KMS の ML-KEM キーと PQ-HPKE で RSA 暗号を置き換え、Splunk SecOps on AWS、Security Hub の Azure 統合でクロスクラウドのラテラルムーブメント検出"
+  - "Amazon Bedrock AgentCore: エージェント間セマンティックメモリ、Gateway による認証統合、Policy と Guardrails、多層キャッシュ、RL Toolkit"
+  - "AgentCore / Bedrock 事例: Carbon Arc (59 日→約 2.5 時間)、Telia、Nasuni、CNX (Dwight)、Commonwealth Bank of Australia (CommDataIQ)、ワン・オー・ワン"
+  - "SageMaker: HyperPod EKS の機能を SageMaker Studio に統合、SGLang によるプロンプトキャッシュ"
+  - "アーキテクチャ: Istanbul Bridge Pattern (Local Zone を PII ファイアウォールに)、Meltwater の Graviton4 移行、Bajaj の OpenSearch、IBM の IAM アクセスキー管理 (49.3%→100%)"
+  - "Compute: ENI 強制デタッチによるノード復旧、Outposts と ステートフルファイアウォール、モバイルアプリ完全性の検証"
+  - "日本語ブログ: Rapidus の半導体設計環境、RAG の ACL リアルタイム適用、Smartsheet MCP、Chronos-3、月刊 AWS 製造 12 月号"
