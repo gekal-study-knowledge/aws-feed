@@ -1,0 +1,16 @@
+"entries":
+  "5f857c06a40590b31647f4641f8e5745":
+    "id": "5f857c06a40590b31647f4641f8e5745"
+    "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption"
+    "link": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/"
+    "published": "2026-12-08 05:04:04"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "Many applications encrypt data keys and other secrets with an RSA key in AWS Key Management Service (AWS KMS). This post shows you how to help protect those secrets with a quantum-resistant alternative. AWS KMS is a managed service for creating and controlling the cryptographic keys that protect your data. It now supports Module-Lattice-Based Key-Encapsulation […]"
+  "f1c79c433c12a45a1ef0f587a01316ac":
+    "id": "f1c79c433c12a45a1ef0f587a01316ac"
+    "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS"
+    "link": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/"
+    "published": "2026-12-08 02:08:17"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads. The problem is what happens next. […]"
+"last_updated": "2026-12-08 09:18:06 JST"

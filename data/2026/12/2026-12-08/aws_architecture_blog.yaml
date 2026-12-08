@@ -1,0 +1,30 @@
+"entries":
+  "989521bc62139113ff4ad2b273044ad9":
+    "id": "989521bc62139113ff4ad2b273044ad9"
+    "title": "How IBM automated IAM access key governance at enterprise scale"
+    "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/"
+    "published": "2026-12-08 01:59:46"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment."
+  "480e27d12d4b44489417c7310629a2d5":
+    "id": "480e27d12d4b44489417c7310629a2d5"
+    "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service"
+    "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/"
+    "published": "2026-12-08 01:11:10"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access."
+  "2ae8892900857164fdca95af2e91b414":
+    "id": "2ae8892900857164fdca95af2e91b414"
+    "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4"
+    "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/"
+    "published": "2026-12-08 00:58:41"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads."
+  "179700de13cb483f5c8dbf088fe064f2":
+    "id": "179700de13cb483f5c8dbf088fe064f2"
+    "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI"
+    "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/"
+    "published": "2026-12-08 00:55:42"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink."
+"last_updated": "2026-12-08 09:18:06 JST"

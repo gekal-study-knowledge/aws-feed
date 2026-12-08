@@ -1,0 +1,23 @@
+"entries":
+  "7863dc8833bedf7d11ae9c8f5f7cd6de":
+    "id": "7863dc8833bedf7d11ae9c8f5f7cd6de"
+    "title": "Verifying mobile app integrity at the API layer using AWS serverless"
+    "link": "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless/"
+    "published": "2026-12-08 01:43:15"
+    "fetched": "2026-12-08 09:18:07"
+    "summary": "Valid user credentials can be reverse-engineered out of a mobile app and used from unofficial clients your backend cannot distinguish. This post presents a layered serverless architecture on AWS that verifies both the user and the application on every API request, using platform attestation, a Lambda authorizer on Amazon API Gateway, and the AWS WAF Mobile SDK."
+  "fa3ffecaa0f543d67e984a56d619b84b":
+    "id": "fa3ffecaa0f543d67e984a56d619b84b"
+    "title": "Keeping AWS Outposts and your stateful firewall on the same page"
+    "link": "https://aws.amazon.com/blogs/compute/keeping-aws-outposts-and-your-stateful-firewall-on-the-same-page/"
+    "published": "2026-12-08 01:27:58"
+    "fetched": "2026-12-08 09:18:07"
+    "summary": "An AWS Outposts deployment behind a single stateful firewall with dual local gateway uplinks can see long-lived sessions break when both uplinks are active, because return traffic becomes asymmetric. This post explains why and shows three supported ways to keep both uplinks active while preserving full stateful inspection."
+  "5fc91d9931d49532e1501ec50e68da0d":
+    "id": "5fc91d9931d49532e1501ec50e68da0d"
+    "title": "Stateful node recovery using Amazon EC2 ENI force detach"
+    "link": "https://aws.amazon.com/blogs/compute/stateful-node-recovery-using-amazon-ec2-eni-force-detach/"
+    "published": "2026-12-08 01:26:01"
+    "fetched": "2026-12-08 09:18:07"
+    "summary": "Release the secondary ENI from a failed Amazon EC2 instance using force detach with Auto Scaling lifecycle hooks."
+"last_updated": "2026-12-08 09:18:07 JST"

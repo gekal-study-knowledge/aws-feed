@@ -1,0 +1,9 @@
+"entries":
+  "4ea6a7971b8db9468a3138db7fea33fa":
+    "id": "4ea6a7971b8db9468a3138db7fea33fa"
+    "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda"
+    "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"
+    "published": "2026-12-07 23:43:57"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong."
+"last_updated": "2026-12-08 09:18:06 JST"

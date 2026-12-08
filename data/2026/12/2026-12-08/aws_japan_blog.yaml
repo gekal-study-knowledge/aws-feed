@@ -1,0 +1,9 @@
+"entries":
+  "c8672cc0bd53fadc35025f0958036d5b":
+    "id": "c8672cc0bd53fadc35025f0958036d5b"
+    "title": "AWS KMS の ML-KEM キーによる RSA 暗号の置き換え"
+    "link": "https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/"
+    "published": "2026-12-08 09:06:07"
+    "fetched": "2026-12-08 09:18:06"
+    "summary": "本記事では、harvest now, decrypt later の脅威に備え、AWS Key Management Service (AWS KMS) の ML-KEM キーで共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法を紹介します。AWS CLI で新しい Encapsulate API と Decapsulate API を呼び出す例と、OpenSSL で AWS KMS を呼び出さずにカプセル化する例を説明します。さらに、PQ-HPKE を実装した Python のサンプルアプリケーション、最小権限のキーポリシー、ポスト量子 TLS による API トラフィックの保護、移行時の考慮事項も解説します。"
+"last_updated": "2026-12-08 09:18:06 JST"
