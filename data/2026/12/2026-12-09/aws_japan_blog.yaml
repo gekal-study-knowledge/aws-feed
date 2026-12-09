@@ -1,0 +1,23 @@
+"entries":
+  "71b4c2ba44f7455656be30383da3f2b6":
+    "id": "71b4c2ba44f7455656be30383da3f2b6"
+    "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化"
+    "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/"
+    "published": "2026-12-09 16:42:47"
+    "fetched": "2026-12-09 18:23:41"
+    "summary": "本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]"
+  "56cc99c33575c7d8adcbe24321000dd9":
+    "id": "56cc99c33575c7d8adcbe24321000dd9"
+    "title": "ノンパートナーのエンジニアも Japan All AWS Credentials Engineers を目指そう！"
+    "link": "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/"
+    "published": "2026-12-09 15:10:48"
+    "fetched": "2026-12-09 18:23:41"
+    "summary": "Japan All AWS Certifications Engineers は、ノンパートナーのエンジニアも表彰の対象に含めることにいたしました。 ぜひこの機会に Japan All AWS Credentials Engineers にチャレンジください！"
+  "1a390719c4b035c6f0ddda00740d8af7":
+    "id": "1a390719c4b035c6f0ddda00740d8af7"
+    "title": "NTTドコモ『dメニュー』が実践する Amazon OpenSearch Service による記事レコメンド"
+    "link": "https://aws.amazon.com/jp/blogs/news/docomo-dmenu-news-recommendation/"
+    "published": "2026-12-09 10:18:39"
+    "fetched": "2026-12-09 18:23:41"
+    "summary": "『dメニュー』は、株式会社NTTドコモ（以下、docomo）が提供するポータルサービスであり、ニュースをはじめとした多様な記事コンテンツをユーザーへ日々届けています。『dメニュー』のなかでも、ユーザーごとに「今このユーザーに合いそうな記事」を選び出して表示する記事レコメンドは、体験を左右する中心的な機能のひとつです。この記事レコメンドは、多数のリクエストを継続的に処理する大規模なオンラインシステムであり、その中核でベクトル検索基盤として Amazon OpenSearch Service を利用しています。 本記事では、この記事レコメンド基盤における Amazon OpenSearch Service の活用方法と、実運用のなかで積み重ねてきたチューニングの工夫を紹介します。"
+"last_updated": "2026-12-09 18:23:41 JST"
