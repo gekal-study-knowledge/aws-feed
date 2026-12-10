@@ -1,16 +1,19 @@
 "date": "2026-12-10"
-"generated_at": "2026-12-10 22:02:25 JST"
+"generated_at": "2026-12-11 06:00:47 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 6
+"article_count": 8
 "sources":
+  - "aws_japan_blog"
   - "aws_machine_learning_blog"
   - "aws_security_bulletins"
   - "aws_whats_new"
 "overview": |
-  この日は 3 ソースから 6 本 (What's New 3 本、Machine Learning Blog 2 本、セキュリティ速報 1 本) で、エージェントによる決済とセキュリティ速報、移行・分析・音声の新機能が取り上げられました。Machine Learning Blog の 2 本はいずれも Amazon Bedrock AgentCore の決済機能 AgentCore payments がエージェンティックコマースに対応したことを扱い、販売者はチャット画面の中で販売を完了するショッピングエージェントを作れるようになりました。提供開始時点で Stripe、PayPal、Amazon Pay を 1 つの API で扱え、すべての請求を購入者が承認するホスト型の承認画面、署名付きのマンデート、組み込みのオブザーバビリティを備え、同じ会話の中で購入を完了できるとしています。セキュリティ速報では、Research and Engineering Studio (RES) の ssh_keygen PAM モジュールでのローカル権限昇格 CVE-2026-146624 (2026-211-AWS、2026 年 12 月 9 日公開) が公表されました。ユーザーの SSH ディレクトリの所有者を変更する際にシンボリックリンクをたどるため、認証済みの管理者でないユーザーが細工したシンボリックリンクで Linux 仮想デスクトップホストの root 権限を得られるおそれがあり、2026.09 より前のバージョンが影響を受けます。What's New では、AWS Transform が .NET のモダナイゼーションで変換後のアプリケーションが元と同じように動くかを確かめる検証機能をプレビューで追加し、コードの完全性 (欠落やスタブがないか)、UI、機能の 3 種類の検証を行って差異があればコードを修正し、結果を変換レポートに含めます (UI と機能の検証は Visual Studio で実行)。Amazon Redshift はフェデレーテッド権限の設定を簡素化し、ウェアハウスを登録して一度定義したデータ権限を、アカウント内のすべてのウェアハウスで信頼されたアイデンティティの伝播 (TIP) の ID に自動で適用するようになり、Redshift Serverless の新しい express configuration にも対応しました。AWS Quick では、デスクトップとモバイルでカレンダー、メール、メッセージについて音声で会話できるボイスモードがプレビューとなり、複数ステップの調査は Quick に任せて結果ができたら知らせ、メール送信など承認が必要な操作は画面で承認する形です (米国東部 (バージニア北部) と米国西部 (オレゴン) で利用可能)。
+  この日は 4 ソースから 8 本 (What's New 3 本、Machine Learning Blog 2 本、Japan Blog 2 本、セキュリティ速報 1 本) で、エージェントによる決済とセキュリティ速報、移行・分析・音声の新機能、金融業界向けの取り組みが取り上げられました。Machine Learning Blog の 2 本はいずれも Amazon Bedrock AgentCore の決済機能 AgentCore payments がエージェンティックコマースに対応したことを扱い、販売者はチャット画面の中で販売を完了するショッピングエージェントを作れるようになりました。提供開始時点で Stripe、PayPal、Amazon Pay を 1 つの API で扱え、すべての請求を購入者が承認するホスト型の承認画面、署名付きのマンデート、組み込みのオブザーバビリティを備え、同じ会話の中で購入を完了できるとしています。セキュリティ速報では、Research and Engineering Studio (RES) の ssh_keygen PAM モジュールでのローカル権限昇格 CVE-2026-146624 (2026-211-AWS、2026 年 12 月 9 日公開) が公表されました。ユーザーの SSH ディレクトリの所有者を変更する際にシンボリックリンクをたどるため、認証済みの管理者でないユーザーが細工したシンボリックリンクで Linux 仮想デスクトップホストの root 権限を得られるおそれがあり、2026.09 より前のバージョンが影響を受けます。What's New では、AWS Transform が .NET のモダナイゼーションで変換後のアプリケーションが元と同じように動くかを確かめる検証機能をプレビューで追加し、コードの完全性 (欠落やスタブがないか)、UI、機能の 3 種類の検証を行って差異があればコードを修正し、結果を変換レポートに含めます (UI と機能の検証は Visual Studio で実行)。Amazon Redshift はフェデレーテッド権限の設定を簡素化し、ウェアハウスを登録して一度定義したデータ権限を、アカウント内のすべてのウェアハウスで信頼されたアイデンティティの伝播 (TIP) の ID に自動で適用するようになり、Redshift Serverless の新しい express configuration にも対応しました。AWS Quick では、デスクトップとモバイルでカレンダー、メール、メッセージについて音声で会話できるボイスモードがプレビューとなり、複数ステップの調査は Quick に任せて結果ができたら知らせ、メール送信など承認が必要な操作は画面で承認する形です (米国東部 (バージニア北部) と米国西部 (オレゴン) で利用可能)。Japan Blog では、2026 年 10 月 20 日に開催した金融業界向けイベント「AWS FSI GenAI Builders Guild」(金融の未来を生成 AI で共に創る) の開催報告と、aegise 社との共著で、AWS Payment Cryptography を使ってリモートキーインジェクション (RKI) と復号のための鍵を一元管理する事例が公開されました。
 "topics":
   - "セキュリティ速報: CVE-2026-146624 (2026-211-AWS) Research and Engineering Studio の ssh_keygen PAM モジュールがシンボリックリンクをたどり、非管理者ユーザーが Linux 仮想デスクトップホストで root を取得し得る、2026.09 より前が影響"
   - "エージェント決済: AgentCore payments がエージェンティックコマースに対応 (Stripe・PayPal・Amazon Pay を 1 つの API で、購入者の承認、署名付きマンデート、オブザーバビリティ)"
   - "移行: AWS Transform が .NET モダナイゼーションの検証機能をプレビュー (コード完全性・UI・機能の 3 種類、差異は自動修正しレポートに記録)"
   - "分析: Redshift がフェデレーテッド権限の設定を簡素化し複数ウェアハウスで TIP に対応、Redshift Serverless の express configuration もサポート"
   - "AWS Quick: カレンダー・メール・メッセージを音声で扱うボイスモードがプレビュー (us-east-1 / us-west-2)"
+  - "決済セキュリティ: aegise が AWS Payment Cryptography で RKI と復号の鍵を一元管理する事例"
+  - "イベント: AWS FSI GenAI Builders Guild (2026-10-20 開催) の開催報告"
