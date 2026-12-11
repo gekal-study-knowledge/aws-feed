@@ -1,0 +1,9 @@
+"entries":
+  "f428c08c056252cda615d9fdf68c5135":
+    "id": "f428c08c056252cda615d9fdf68c5135"
+    "title": "Deploy Java apps from source to Elastic Beanstalk Cluster Mode"
+    "link": "https://aws.amazon.com/blogs/compute/deploy-java-apps-from-source-to-elastic-beanstalk-cluster-mode/"
+    "published": "2026-12-11 03:08:47"
+    "fetched": "2026-12-11 16:32:28"
+    "summary": "AWS Elastic Beanstalk Cluster Mode takes over the operational work beneath your applications. In this post, we deploy a Java application to Cluster Mode from source code and turn on built-in logs, metrics, and traces in Amazon CloudWatch, with the application code unchanged."
+"last_updated": "2026-12-11 16:32:28 JST"
