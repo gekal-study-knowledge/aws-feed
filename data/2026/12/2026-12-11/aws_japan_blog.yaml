@@ -62,4 +62,11 @@
     "published": "2026-12-11 10:34:00"
     "fetched": "2026-12-11 16:32:26"
     "summary": "AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。"
-"last_updated": "2026-12-11 16:32:26 JST"
+  "3bc3111e972fb33790226c1d8cfdf895":
+    "id": "3bc3111e972fb33790226c1d8cfdf895"
+    "title": "Well-Architected Foundations Accelerator と継続的なアセスメント"
+    "link": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/"
+    "published": "2026-12-11 21:19:53"
+    "fetched": "2026-12-12 10:05:59"
+    "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。"
+"last_updated": "2026-12-12 10:05:59 JST"

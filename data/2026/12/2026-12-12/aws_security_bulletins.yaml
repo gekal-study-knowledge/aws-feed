@@ -1,0 +1,23 @@
+"entries":
+  "c592faba4d7a00cf724fcac37591023f":
+    "id": "c592faba4d7a00cf724fcac37591023f"
+    "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/"
+    "published": "2026-12-12 02:53:38"
+    "fetched": "2026-12-12 10:06:00"
+    "summary": "<p><b>Bulletin ID:</b> 2026-212-AWS<br /> <b>Publication Date:</b> 12/11/2026 09:00 AM PST</p> \n<p><b>Description:</b></p> \n<p>Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft identified (i) CVE-2026-142748, a remote code execution issue in Microsoft .NET Framework affecting IIS/ASP.NET hosts on Windows Server, (ii) CVE-2026-145705 an information disclosure issue in Windows HTTP.sys affecting IIS hosts on Windows Server and Windows client versions, and (iii) CVE-2026-105519 a remote code execution issue in Microsoft IIS affecting IIS/ASP.NET hosts on Windows Server.</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-212-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "f238b4da7f7ee9c4ebcef59c680e67e0":
+    "id": "f238b4da7f7ee9c4ebcef59c680e67e0"
+    "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/"
+    "published": "2026-12-12 06:56:26"
+    "fetched": "2026-12-12 10:06:00"
+    "summary": "<p><b>Bulletin ID:</b> 2026-213-AWS<br /> <b>Publication Date:</b> 12/11/2026 13:30 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted.</p> \n<p>s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets but can be configured to do so.</p> \n<p>Builds without the FIPS TLS provider feature are not affected.</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-213-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "248d8578c533c468f8fbca846ff15cf6":
+    "id": "248d8578c533c468f8fbca846ff15cf6"
+    "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/"
+    "published": "2026-12-12 06:56:36"
+    "fetched": "2026-12-12 10:06:00"
+    "summary": "<p><b>Bulletin ID:</b> 2026-214-AWS<br /> <b>Publication Date:</b> 12/11/2026 13:30 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.</p> \n<p><b>Impacted versions:</b> &lt; v1.93.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-214-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-12 10:06:00 JST"
