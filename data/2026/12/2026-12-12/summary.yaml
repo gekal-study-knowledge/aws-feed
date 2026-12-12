@@ -1,0 +1,16 @@
+"date": "2026-12-12"
+"generated_at": "2026-12-12 22:01:28 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 7
+"sources":
+  - "aws_machine_learning_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 3 ソースから 7 本 (セキュリティ速報 3 本、What's New 3 本、Machine Learning Blog 1 本) で、セキュリティ速報と Amazon Bedrock の新しいエージェント・モデル、データベースの運用機能が取り上げられました。セキュリティ速報では、Microsoft が公表した 3 件の脆弱性 (2026-212-AWS、2026 年 12 月 11 日公開) として、IIS / ASP.NET を動かす Windows Server に影響する .NET Framework のリモートコード実行 CVE-2026-142748、Windows Server とクライアントの IIS ホストに影響する HTTP.sys の情報漏えい CVE-2026-145705、IIS のリモートコード実行 CVE-2026-105519 が取り上げられました。s2n-quic では 2 件が公表され、FIPS TLS プロバイダー機能を有効にしたビルドで、認証されていないリモートのピアがサーバーのすべての QUIC 接続を切断させ再起動まで新規接続を受け付けなくできる CVE-2026-149916 (2026-213-AWS、リトライパケットを受けたクライアントも同様に失敗し得る、FIPS 機能なしのビルドは影響なし) と、細工した QUIC フレームでフレーム再構成処理のメモリーと CPU を枯渇させ、そのエンドポイントの全接続をサービス拒否にできる CVE-2026-150127 (2026-214-AWS、v1.93.0 より前が影響) です。Machine Learning Blog では、Claude Managed Agents for Amazon Bedrock のプレビューが発表されました。Anthropic のマネージドなエージェントループを AWS のサービスとして動かすもので、モデル呼び出しは自分のアカウントの IAM ロールで実行され、ツールは自分が管理する環境で動き、プライベートなシステムには AgentCore Gateway 経由で接続します。What's New では、OpenAI GPT-6.3 Astra が Amazon Bedrock で一般提供となりました。GPT-6.2 Astra の後継となる、複雑なコーディング、ビジュアルデザイン、専門業務向けのフラッグシップモデルで、少ない指示と反復で成果を出せるためトークン効率が高まりタスクあたりのコストを下げられるとしています。Amazon RDS for SQL Server と RDS for Oracle は、追加ストレージボリューム (最大 3 つ追加して 256 TiB まで拡張) を使う DB インスタンスでもクロスリージョン自動バックアップに対応し、数分以内の RPO で別リージョンにポイントインタイムリストアできるようになりました (全商用リージョンと GovCloud (US) の対応リージョン)。Amazon Aurora DSQL は CDC ストリームの AWS CloudFormation 対応として AWS::DSQL::Stream リソースを追加し、クラスターや Kinesis の送信先と同じスタックでストリームをコードとして管理できます (マルチリージョンクラスターでは 1 つのリージョンのストリームで全リージョンのコミットを捕捉)。
+"topics":
+  - "セキュリティ速報: Microsoft の 3 件 (2026-212-AWS) — .NET Framework の RCE CVE-2026-142748、HTTP.sys の情報漏えい CVE-2026-145705、IIS の RCE CVE-2026-105519"
+  - "セキュリティ速報: s2n-quic の DoS 2 件 — FIPS ビルドで全 QUIC 接続が落ちる CVE-2026-149916 (2026-213-AWS)、細工したフレームで資源枯渇する CVE-2026-150127 (2026-214-AWS、v1.93.0 未満)"
+  - "エージェント: Claude Managed Agents for Amazon Bedrock がプレビュー (自アカウントの IAM ロールで実行、AgentCore Gateway でプライベート接続)"
+  - "モデル: OpenAI GPT-6.3 Astra が Amazon Bedrock で GA (GPT-6.2 Astra の後継)"
+  - "データベース: RDS for SQL Server / Oracle が追加ストレージボリューム使用時もクロスリージョン自動バックアップに対応、Aurora DSQL の CDC ストリームが CloudFormation (AWS::DSQL::Stream) に対応"
