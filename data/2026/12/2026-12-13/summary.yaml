@@ -1,0 +1,11 @@
+"date": "2026-12-13"
+"generated_at": "2026-12-14 08:06:56 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 2
+"sources":
+  - "aws_japan_blog"
+"overview": |
+  この日は AWS 日本語ブログの 2 本で、分析パイプラインのオーケストレーションとコスト分析の記事でした。1 本目は、Amazon MWAA の Provisioned 環境で DuckDB を Airflow のタスク内で実行し、分析パイプラインをオーケストレーションする方法です。共有推論サービスのショーバックを例に、Amazon S3 の Parquet データを DuckDB で変換し、Amazon S3 Tables の Apache Iceberg テーブルとして発行・検証する手順を解説しており、単一のワーカーで処理できる、範囲が限られた SQL 中心のワークロードに向くパターンだとしています。2 本目は、2026 年 11 月 20 日に公開された英語記事の抄訳で、AWS Billing and Cost Management のデータハブ (プレビュー) を使って AWS Ops Agent for FinOps にリソースレベルのコストを質問する方法を紹介しています。データハブは、FinOps エージェントが SQL でコストと使用量のデータを問い合わせられるマネージドのデータ層で、コスト変動の裏にある個々のリソースの特定、チームやコスト配分タグ別の内訳、リソースごとのコストと使用量の時間単位の推移を、データエクスポートの設定やコストデータのパイプラインの構築・運用なしに得られるものです。
+"topics":
+  - "データ分析 (日本語ブログ): Amazon MWAA (Provisioned) の Airflow タスク内で DuckDB を実行し、S3 の Parquet を変換して S3 Tables の Iceberg テーブルとして発行・検証するパターン (単一ワーカーで足りる SQL 中心のワークロード向け)"
+  - "コスト管理 (日本語抄訳): AWS Billing and Cost Management のデータハブ (プレビュー) で AWS Ops Agent for FinOps にリソースレベルのコストを質問 (SQL でコスト・使用量を問い合わせ、データエクスポートやパイプラインの構築は不要)"
