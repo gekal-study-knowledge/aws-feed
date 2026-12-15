@@ -1,11 +1,12 @@
 "date": "2026-12-14"
-"generated_at": "2026-12-14 22:01:02 JST"
+"generated_at": "2026-12-15 22:02:00 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 10
+"article_count": 16
 "sources":
   - "aws_japan_blog"
+  - "aws_whats_new"
 "overview": |
-  この日は AWS ジャパンブログのみで 10 本。コスト管理では、AWS Billing and Cost Management の AI コストガバナンス、re:Invent 2026 のクラウド財務管理 (FinOps) 関連発表のまとめ、カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューが使えるようになった件が紹介された。コンプライアンスでは、2026 年の ISO (9001、27001、27017、27018、27701、20000-1、22301) と CSA STAR CCM v4.0 の認証書が提供開始され AWS DevOps Agent と Kiro が対象に追加されたほか、2026 年 11 月に ISO/IEC 42001:2023 の 2 回目のサーベイランス審査を指摘事項なしで完了し AWS DevOps Agent も対象に加わった。SAP のパブリッククラウド ERP「SAP GROW」が東京リージョンで一般提供。週刊 AWS では Claude Sonnet 5.5 の Bedrock 日本クロスリージョン推論対応や Bedrock 新コンソールなどが取り上げられ、ほかに週刊生成 AI、OpenAI on AWS Day Japan の開催報告、マーブル社の Kiro ハッカソン研修事例が公開された。
+  この日は 2 ソースから計 16 本 (AWS ジャパンブログ 10 本、What's New 6 本)。コスト管理では、AWS Billing and Cost Management の AI コストガバナンス、re:Invent 2026 のクラウド財務管理 (FinOps) 関連発表のまとめ、カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューが使えるようになった件が紹介された。コンプライアンスでは、2026 年の ISO (9001、27001、27017、27018、27701、20000-1、22301) と CSA STAR CCM v4.0 の認証書が提供開始され AWS DevOps Agent と Kiro が対象に追加されたほか、2026 年 11 月に ISO/IEC 42001:2023 の 2 回目のサーベイランス審査を指摘事項なしで完了し AWS DevOps Agent も対象に加わった。SAP のパブリッククラウド ERP「SAP GROW」が東京リージョンで一般提供。週刊 AWS では Claude Sonnet 5.5 の Bedrock 日本クロスリージョン推論対応や Bedrock 新コンソールなどが取り上げられ、ほかに週刊生成 AI、OpenAI on AWS Day Japan の開催報告、マーブル社の Kiro ハッカソン研修事例が公開された。What's New では、Amazon Bedrock が英国 (ロンドン、eu-west-2) で Claude Sonnet 5.5 と Claude Haiku 5.5 のリージョン内推論に対応し、Amazon S3 Express One Zone が大阪、ミラノ、テルアビブ、ハイデラバード、メルボルン、タイの 6 リージョンに拡大、Amazon Aurora DSQL がメルボルンとシドニー間のマルチリージョンピアリングに対応した。AWS assistant は IAM 権限のないマネジメントコンソール利用者にも公開情報に基づくガイダンスを提供するようになり、AWS Quick の Generate Analysis は既存分析の自然言語編集に対応、AWS Network Firewall は EKS / ECS のコンテナ属性フィルターで論理演算子 (OR / NOT) をサポートした。
 "topics":
   - "コスト管理: AWS Billing and Cost Management の AI コストガバナンスを発表"
   - "コスト管理: re:Invent 2026 のクラウド財務管理 (FinOps) 関連の主要発表まとめ"
@@ -13,5 +14,11 @@
   - "コンプライアンス: 2026 年の ISO 各種・CSA STAR CCM v4.0 認証書を提供開始、AWS DevOps Agent と Kiro を対象に追加"
   - "コンプライアンス: ISO/IEC 42001:2023 の 2 回目サーベイランス審査を指摘事項なしで完了 (2026 年 11 月)、AWS DevOps Agent を追加"
   - "SAP: SAP GROW がアジアパシフィック (東京) リージョンで一般提供"
+  - "生成 AI: Amazon Bedrock が UK (ロンドン、eu-west-2) で Claude Sonnet 5.5 / Claude Haiku 5.5 のリージョン内推論に対応"
+  - "ストレージ: S3 Express One Zone が大阪・ミラノ・テルアビブ・ハイデラバード・メルボルン・タイの 6 リージョンで利用可能に"
+  - "データベース: Aurora DSQL がメルボルン・シドニー間のマルチリージョンピアリングに対応"
+  - "コンソール: AWS assistant が IAM 権限なしのマネジメントコンソール利用者にも一般的なガイダンスを提供"
+  - "分析: AWS Quick の Generate Analysis が既存分析の自然言語編集に対応"
+  - "ネットワーク: AWS Network Firewall がコンテナ属性フィルター (EKS / ECS) で OR / NOT の論理演算子をサポート"
   - "週刊まとめ: 週刊 AWS 2026/12/07 週 (Claude Sonnet 5.5 の Bedrock 日本クロスリージョン推論、Bedrock 新コンソール、Bedrock Web Search の OpenAI GPT モデル対応など)、週刊生成 AI"
   - "イベント・事例: OpenAI on AWS Day Japan 開催報告、マーブル社新入社員 50 名の Kiro ハッカソン研修"

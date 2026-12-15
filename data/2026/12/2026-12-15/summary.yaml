@@ -1,0 +1,26 @@
+"date": "2026-12-15"
+"generated_at": "2026-12-15 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 20
+"sources":
+  - "aws_japan_blog"
+  - "aws_machine_learning_blog"
+  - "aws_news_blog"
+  - "aws_security_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 6 ソースから 20 本。セキュリティ速報が 2 件あり、CVE-2026-150272 は AWS Systems Manager の AWS-ApplyChefRecipes ドキュメントを Chef Client 11 / 12 で実行した際に Chef ローカルモードのサーバーが認証なしで起動し、管理対象インスタンスのローカルユーザーが root でコードを実行できる可能性がある問題 (Linux / Windows が対象、Chef Client 12 の 2026-11-03 より前と Chef Client 11 の全バージョンが影響)。もう 1 件は AWS Defect Detection Application の Edge CV Portal の認可の問題で、CVE-2026-150126 (ユーザーが指定するバケット名による認可バイパスでユースケース外の S3 バケットを読み書き可能、commit d02a182b より前)、CVE-2026-150290 (モデルコンパイルハンドラーで非メンバーが他ユースケースのアカウントでコンパイル・学習ジョブを開始可能、commit 69b8cb32 より前)、CVE-2026-150291 (既定で無効のポータルロールレジストリ強制が無効な場合に全ユースケースのポータル管理者ロールを取得可能) の 3 件。認証まわりでは、AWS CLI の aws login や SDK、MCP クライアントなど OAuth 対応アプリのサインインセッションを最大 90 日に延長できるようになり、AWS Organizations の招待承諾にワンタイムパスコード (OTP) 検証が加わった。AWS Network Firewall の active threat defense マネージドルールグループは Agentic Offensive Frameworks (ARTEX、Cairn、CyberStrike など) の IoC を検出するようになった。What's New では AWS Transit Gateway の Policy-Based Routing の一般提供、AWS CodeBuild の Lambda MicroVM コンピューティング対応、DynamoDB グローバルテーブルでデータ入りの単一リージョンテーブルをマルチリージョン強整合性 (MRSC) に変換可能に、Amazon Cognito Identity SDK for JavaScript v10、Managed Service for Apache Flink (Flink 2.2 以降) の更新・メンテナンス・スケーリング時のダウンタイム 70% 以上削減、MSK Express ブローカーの AWS European Sovereign Cloud (ドイツ) 対応が発表された。News Blog では AWS Ops Agent for FinOps (プレビュー) が登場し、ML ブログは re:Invent 2026 の Bedrock・AgentCore・Strands によるコスト管理とエージェント統制のまとめ、AWS Quick の本番展開の知見を紹介。ジャパンブログでは AWS SRA に沿った設計を支援する MCP サーバー SA3、E2E Testing Skill の公開、電子カルテのクラウド移行、エージェントのデータ活用、公共機関向け AX/DX MeetUp の開催報告が掲載された。
+"topics":
+  - "セキュリティ速報: CVE-2026-150272 SSM の AWS-ApplyChefRecipes で Chef ローカルモードサーバーが認証なし、ローカルユーザーが root でコード実行の恐れ (Chef Client 12 の 2026-11-03 より前、Chef Client 11 全版)"
+  - "セキュリティ速報: AWS Defect Detection Application の Edge CV Portal 認可問題 CVE-2026-150126 / CVE-2026-150290 / CVE-2026-150291 (他バケットの読み書き、他ユースケースでのジョブ起動、管理者ロール取得)"
+  - "認証: AWS CLI (aws login)・SDK・MCP のサインインセッションを最大 90 日に延長可能に"
+  - "認証: AWS Organizations の組織招待の承諾にワンタイムパスコード (OTP) 検証を追加"
+  - "セキュリティ: AWS Network Firewall の active threat defense が Agentic Offensive Frameworks の IoC を検出"
+  - "ネットワーク: AWS Transit Gateway の Policy-Based Routing が一般提供"
+  - "開発: AWS CodeBuild が Lambda MicroVM コンピューティングに対応、Amazon Cognito Identity SDK for JavaScript v10"
+  - "データベース: DynamoDB グローバルテーブルがデータ入り単一リージョンテーブルからの MRSC 変換に対応"
+  - "ストリーミング: Managed Service for Apache Flink (2.2 以降) でダウンタイムを 70% 以上削減、MSK Express ブローカーが European Sovereign Cloud (ドイツ) に対応"
+  - "コスト管理: AWS Ops Agent for FinOps (プレビュー)、re:Invent 2026 の Bedrock / AgentCore / Strands によるコスト管理とエージェント統制のまとめ"
+  - "AI: AWS Quick を全社規模で本番展開するための知見、エージェントのデータ活用能力を高める AWS の新機能"
+  - "ジャパンブログ: SA3 (AWS SRA 準拠の設計を支援する MCP サーバー)、E2E Testing Skill 公開、電子カルテのクラウド移行 第 3 回、公共機関向け AX/DX MeetUp 開催報告"
