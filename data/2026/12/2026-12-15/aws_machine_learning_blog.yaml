@@ -1,0 +1,16 @@
+"entries":
+  "7ae6d8eb4c11c5abaa68e9aa2a1af045":
+    "id": "7ae6d8eb4c11c5abaa68e9aa2a1af045"
+    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
+    "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
+    "published": "2026-12-15 05:02:11"
+    "fetched": "2026-12-15 17:14:14"
+    "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure."
+  "717b8b330d02fbd2c1a86a0dcabffc4e":
+    "id": "717b8b330d02fbd2c1a86a0dcabffc4e"
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands"
+    "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+    "published": "2026-12-15 03:44:07"
+    "fetched": "2026-12-15 17:14:14"
+    "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents."
+"last_updated": "2026-12-15 17:14:14 JST"

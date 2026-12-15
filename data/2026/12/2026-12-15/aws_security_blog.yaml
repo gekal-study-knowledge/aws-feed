@@ -1,0 +1,9 @@
+"entries":
+  "5a30076e7f1a4d4070c4ec36a069cc00":
+    "id": "5a30076e7f1a4d4070c4ec36a069cc00"
+    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP"
+    "link": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/"
+    "published": "2026-12-15 05:05:50"
+    "fetched": "2026-12-15 17:14:12"
+    "summary": "You can now stay signed in to the AWS Command Line Interface (AWS CLI) with aws login, or to OAuth-enabled applications such as the AWS Model Context Protocol (MCP) server, for up to 90 days before re-authenticating. Alongside this new capability, you can also manage how long your users stay signed in and control the […]"
+"last_updated": "2026-12-15 17:14:12 JST"

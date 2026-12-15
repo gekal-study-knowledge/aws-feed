@@ -1,0 +1,16 @@
+"entries":
+  "7d83d22a0008377e33a255db73402b3c":
+    "id": "7d83d22a0008377e33a255db73402b3c"
+    "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/"
+    "published": "2026-12-15 02:54:16"
+    "fetched": "2026-12-15 17:14:12"
+    "summary": "<p><b>Bulletin ID:</b> 2026-215-AWS<br /> <b>Publication Date:</b> 12/14/2026 09:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We are aware of CVE-2026-150272, an issue in the AWS-ApplyChefRecipes document in AWS Systems Manager when it runs with Chef Client 11 or 12. During an active document run, Chef local mode starts a local server without authentication, which might allow a local user on the managed instance to run code as root. Linux and Windows instances are affected.</p> \n<p><b>Impacted versions:</b> Chef Client 12 prior to 2026-11-03; Chef Client 11 (all versions)</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-215-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "909c0fcbafb746b7603ff33bc746d600":
+    "id": "909c0fcbafb746b7603ff33bc746d600"
+    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/"
+    "published": "2026-12-15 07:00:47"
+    "fetched": "2026-12-15 17:14:12"
+    "summary": "<p><b>Bulletin ID:</b> 2026-216-AWS<br /> <b>Publication Date:</b> 12/14/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p> We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. Authorization bypass through a user-controlled bucket name might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location.</p> \n<p>We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32. Reliance on an untrusted request value might allow an authenticated remote user who is not a member of a use case to start model compilation and training jobs in that use case's AWS account.</p> \n<p>We are aware of CVE-2026-150291, an issue in the Edge CV Portal in AWS Defect Detection Application on deployments where portal role registry enforcement is not enabled, which is the default. Reliance on a user-modifiable identity attribute in a security decision might allow an authenticated remote user to obtain the portal administrator role across all use cases.</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-216-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-15 17:14:12 JST"

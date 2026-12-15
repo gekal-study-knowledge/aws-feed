@@ -1,0 +1,9 @@
+"entries":
+  "030fcbcba7d5d4240fa7a2094e0c5840":
+    "id": "030fcbcba7d5d4240fa7a2094e0c5840"
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent"
+    "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
+    "published": "2026-12-15 01:30:02"
+    "fetched": "2026-12-15 17:14:11"
+    "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent."
+"last_updated": "2026-12-15 17:14:11 JST"
