@@ -1,0 +1,23 @@
+"entries":
+  "430912e28a8b1fe3093db92b09e096a2":
+    "id": "430912e28a8b1fe3093db92b09e096a2"
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs"
+    "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    "published": "2026-12-17 05:36:31"
+    "fetched": "2026-12-17 07:52:21"
+    "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill."
+  "9b33bc54645392b9c5ba15fd7ea66ace":
+    "id": "9b33bc54645392b9c5ba15fd7ea66ace"
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    "published": "2026-12-17 04:53:32"
+    "fetched": "2026-12-17 07:52:21"
+    "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation."
+  "c5ff081420f141021db83237dc03fc70":
+    "id": "c5ff081420f141021db83237dc03fc70"
+    "title": "Trust in Depth at work: Let agents do more, on your terms"
+    "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
+    "published": "2026-12-17 01:43:51"
+    "fetched": "2026-12-17 07:52:21"
+    "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo."
+"last_updated": "2026-12-17 07:52:21 JST"

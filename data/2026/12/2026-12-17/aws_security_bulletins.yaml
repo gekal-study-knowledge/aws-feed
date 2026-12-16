@@ -1,0 +1,9 @@
+"entries":
+  "5c04dea5af3492691d1b7587275b57b3":
+    "id": "5c04dea5af3492691d1b7587275b57b3"
+    "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/"
+    "published": "2026-12-17 04:17:15"
+    "fetched": "2026-12-17 07:52:20"
+    "summary": "<p><b>Bulletin ID:</b> 2026-221-AWS<br /> <b>Publication Date:</b> 12/16/2026 11:00 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-152905, an issue in the shell command permission controls in Kiro CLI before 2.18.1. Kiro CLI keeps a list of command options that always require approval, even when the base command is trusted, but the entry for the tar command omitted options that run an external program. When a user has trusted tar, an actor who can place content that the agent processes might cause it to run arbitrary programs as the local user without an approval prompt.</p> \n<p><b>Impacted versions:</b> &lt; 2.18.1</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-221-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-17 07:52:20 JST"
