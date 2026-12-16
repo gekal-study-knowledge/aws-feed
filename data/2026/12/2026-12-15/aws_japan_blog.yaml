@@ -48,4 +48,11 @@
     "published": "2026-12-15 00:28:38"
     "fetched": "2026-12-15 17:14:11"
     "summary": "みなさん、こんにちは。AWS ジャパン パブリックセクター技術統括本部 ヘルスケアソリューションアーキテクトの […]"
-"last_updated": "2026-12-15 17:14:11 JST"
+  "729a75a019018f0a7d8ddf63372a094b":
+    "id": "729a75a019018f0a7d8ddf63372a094b"
+    "title": "ライフサイエンス向け AWS Quick: 研究チームに特化した AI"
+    "link": "https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/"
+    "published": "2026-12-15 15:46:25"
+    "fetched": "2026-12-16 13:04:15"
+    "summary": "AWS Quick for life sciences のプレビュー提供を始めました。創薬研究向けの 2 つのユースケース、Research-Ready Data Foundation と Biomarker and Target Discovery を使うと、科学者は社内データ、ライセンス契約済みのデータ、公開データを 1 つのワークスペースで横断して調べ、出典付きの結果をチームと共有できます。"
+"last_updated": "2026-12-16 13:04:15 JST"

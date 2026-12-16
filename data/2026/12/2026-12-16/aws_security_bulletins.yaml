@@ -1,0 +1,30 @@
+"entries":
+  "7ea65a6e968e93098ca699153cfe5271":
+    "id": "7ea65a6e968e93098ca699153cfe5271"
+    "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/"
+    "published": "2026-12-16 06:24:53"
+    "fetched": "2026-12-16 13:04:16"
+    "summary": "<p><b>Bulletin ID:</b> 2026-217-AWS<br /> <b>Publication Date:</b> 12/15/2026 11:00 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-151562, an issue in the Cognito user pool configuration of Media Resource Manager versions before 1.0.4. An authenticated user could update attributes on their own user profile that the deployment used to determine administrator status, and obtain administrator access to the deployment.</p> \n<p>We identified CVE-2026-152803, an issue in the API authorizer of Media Resource Manager versions before 1.0.4. The authorizer did not verify the signature of Cognito identity tokens, which might allow a remote unauthenticated actor to obtain administrator access to the deployment and its managed workstations by sending a forged token to the deployment's API.</p> \n<p>We identified CVE-2026-152804, an issue in the API request handlers of Media Resource Manager versions before 1.0.4. Several handlers did not check the caller's administrator status or identity, which might allow an authenticated user to perform administrator operations, reset the password of any account in the deployment's directory, and act on other users' workstations.</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-217-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "eff8459b81f767541b4b2fd43a288f4c":
+    "id": "eff8459b81f767541b4b2fd43a288f4c"
+    "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-218-aws/"
+    "published": "2026-12-16 06:25:13"
+    "fetched": "2026-12-16 13:04:16"
+    "summary": "<p><b>Bulletin ID:</b> 2026-218-AWS<br /> <b>Publication Date:</b> 12/15/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version.</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-218-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "808ca68dfde310e2b5572e6b6f22a251":
+    "id": "808ca68dfde310e2b5572e6b6f22a251"
+    "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/"
+    "published": "2026-12-16 06:25:30"
+    "fetched": "2026-12-16 13:04:16"
+    "summary": "<p><b>Bulletin ID:</b> 2026-219-AWS<br /> <b>Publication Date:</b> 12/15/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions 14.4.0 up to, but not including, 14.6.0. The generator did not keep the per-user scoping of Gen1 private and protected storage paths, so in a migrated application any authenticated user might perform the storage actions the application granted authenticated users in Gen1 on other users' private and protected files, including files uploaded before the migration.</p> \n<p><b>Impacted versions:</b> &gt;= 14.4.0 AND &lt; 14.6.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-219-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "753326af69d2c385299524dccb3381b7":
+    "id": "753326af69d2c385299524dccb3381b7"
+    "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/"
+    "published": "2026-12-16 06:25:43"
+    "fetched": "2026-12-16 13:04:16"
+    "summary": "<p><b>Bulletin ID:</b> 2026-220-AWS<br /> <b>Publication Date:</b> 12/15/2026 12:30 PM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell and cmd.exe in a way that could select a file in the current directory instead of the system program. As a result, a crafted file placed in the directory from which the update command is run might execute with the privileges of the user running it, which may include Administrator privileges on system-wide installations.</p> \n<p><b>Impacted versions:</b> &gt;= 2.36.0 AND &lt; 2.39.1</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-220-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-16 13:04:16 JST"
