@@ -48,4 +48,11 @@
     "published": "2026-12-16 08:36:31"
     "fetched": "2026-12-16 13:04:15"
     "summary": "本記事では、Lean プロジェクトを立ち上げた Leo de Moura が、2024 年 7 月の CAV での基調講演を基に、オープンソースの関数型プログラミング言語であり対話型定理証明器でもある Lean を紹介します。形式数学、ソフトウェアとハードウェアの検証、数学とコード合成のための AI、数学とコンピュータサイエンスの教育という 4 つのユースケースを説明し、簡単なコード例で証明の流れを解説します。さらに、AWS での活用例として、形式的検証に Lean を使用する Cedar、LNSym、SampCert と、大規模言語モデル (LLM) と形式数学の関係を探求する AILean を取り上げます。"
-"last_updated": "2026-12-16 13:04:15 JST"
+  "26a60fd237b998881c4a4db526f70bc4":
+    "id": "26a60fd237b998881c4a4db526f70bc4"
+    "title": "Amazon が自動推論を支える Lean 言語を開発する Lean Focused Research Organization を支援"
+    "link": "https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization/"
+    "published": "2026-12-16 08:38:56"
+    "fetched": "2026-12-17 00:46:08"
+    "summary": "本記事では、Amazon による Lean Focused Research Organization (FRO) への多額の長期的な財政支援と、その理由を紹介します。AI エージェントが重大な意思決定を担う場面が増える中、プログラミング言語 Lean を使用すると、AI エージェントが安全に動作することを数学的に証明できます。Policy in Amazon Bedrock AgentCore、AWS Clean Rooms、AWS Neuron、Amazon Aurora での活用例を取り上げます。また、生成 AI と Lean を組み合わせて信頼できる AI エージェントを実現する取り組みと、Lean をオープンに開発する意義も解説します。"
+"last_updated": "2026-12-17 00:46:08 JST"
