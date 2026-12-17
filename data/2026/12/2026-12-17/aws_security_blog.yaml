@@ -1,0 +1,16 @@
+"entries":
+  "93f0df640403608c9a278daba8fc488b":
+    "id": "93f0df640403608c9a278daba8fc488b"
+    "title": "What to do when you suspect a security event in your AWS account"
+    "link": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/"
+    "published": "2026-12-17 11:31:25"
+    "fetched": "2026-12-17 11:58:47"
+    "summary": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails […]"
+  "171afced5aae02c8b3dd5fb23263b499":
+    "id": "171afced5aae02c8b3dd5fb23263b499"
+    "title": "Accelerating PQC migration on AWS"
+    "link": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/"
+    "published": "2026-12-17 10:58:49"
+    "fetched": "2026-12-17 11:58:47"
+    "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized mechanisms where feasible, while accelerating their adoption of PQC. Amazon […]"
+"last_updated": "2026-12-17 11:58:47 JST"
