@@ -1,0 +1,9 @@
+"entries":
+  "07ca4047eba1e122c58151f09fd77f5e":
+    "id": "07ca4047eba1e122c58151f09fd77f5e"
+    "title": "How we built a composable clinical data layer at Merck & Co., Inc."
+    "link": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/"
+    "published": "2026-12-18 03:37:53"
+    "fetched": "2026-12-18 05:55:22"
+    "summary": "Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized submission datasets inside database lock."
+"last_updated": "2026-12-18 05:55:22 JST"

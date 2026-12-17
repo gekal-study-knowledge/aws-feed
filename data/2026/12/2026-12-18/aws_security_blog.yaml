@@ -1,0 +1,23 @@
+"entries":
+  "a86215c0b2fa789e78db70aa6e7f9974":
+    "id": "a86215c0b2fa789e78db70aa6e7f9974"
+    "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/"
+    "published": "2026-12-18 05:05:31"
+    "fetched": "2026-12-18 05:55:22"
+    "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts want to ask questions about enrollment, subsidy disbursement, and installation data on […]"
+  "524853fbf6af00ed11bc2d8aa0ca6846":
+    "id": "524853fbf6af00ed11bc2d8aa0ca6846"
+    "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access"
+    "link": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/"
+    "published": "2026-12-18 04:29:22"
+    "fetched": "2026-12-18 05:55:22"
+    "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets service providers manage time-bound access to AWS accounts outside their organization, without provisioning and tracking IAM roles by hand. CODA is an opt-in service today and is available at no additional charge […]"
+  "d690db9d1d492e40784bcc5da1277bc7":
+    "id": "d690db9d1d492e40784bcc5da1277bc7"
+    "title": "How AWS and OpenAI created a more secure training environment for frontier models"
+    "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/"
+    "published": "2026-12-18 02:00:02"
+    "fetched": "2026-12-18 05:55:22"
+    "summary": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]"
+"last_updated": "2026-12-18 05:55:22 JST"

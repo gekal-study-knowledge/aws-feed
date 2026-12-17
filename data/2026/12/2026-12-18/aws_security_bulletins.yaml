@@ -1,0 +1,9 @@
+"entries":
+  "66f6a7a84df204d5c4a7355b82504be0":
+    "id": "66f6a7a84df204d5c4a7355b82504be0"
+    "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/"
+    "published": "2026-12-18 04:55:24"
+    "fetched": "2026-12-18 05:55:22"
+    "summary": "<p><b>Bulletin ID:</b> 2026-228-AWS<br /> <b>Publication Date:</b> 12/17/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>We identified CVE-2026-149929, an issue in the training and AI Registry workflows of the SageMaker Python SDK. The SDK derived a predictable default Amazon S3 bucket name and used that bucket without verifying that the caller's account owns it. A remote actor who creates that bucket before the customer first uses it in a region could receive customer training data and replace model artifacts used by downstream workflows.</p> \n<p><b>Impacted versions:</b> &gt;= 3.1.0 AND &lt; 3.22.1</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-228-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-18 05:55:22 JST"
