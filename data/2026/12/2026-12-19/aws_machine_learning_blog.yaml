@@ -1,0 +1,9 @@
+"entries":
+  "39c85d4bd3f128e1f3ec0eabddd6a0f7":
+    "id": "39c85d4bd3f128e1f3ec0eabddd6a0f7"
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+    "published": "2026-12-19 03:17:12"
+    "fetched": "2026-12-19 03:36:24"
+    "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success."
+"last_updated": "2026-12-19 03:36:24 JST"

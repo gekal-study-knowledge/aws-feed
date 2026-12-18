@@ -1,0 +1,9 @@
+"entries":
+  "0746c7c869ca01fea45a806e539d3d29":
+    "id": "0746c7c869ca01fea45a806e539d3d29"
+    "title": "信頼できる小型の意思決定モデルをどう学習するか"
+    "link": "https://aws.amazon.com/jp/blogs/news/small-decision-models/"
+    "published": "2026-12-19 02:15:28"
+    "fetched": "2026-12-19 03:36:22"
+    "summary": "Kiro がツール承認やモデルカスケード、安全性ガードレールに使う、2B、9B、27B の小型意思決定モデルの学習方法を紹介します。評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確認する方法、QK-norm ヘッドによる学習の安定化を解説します。"
+"last_updated": "2026-12-19 03:36:22 JST"
