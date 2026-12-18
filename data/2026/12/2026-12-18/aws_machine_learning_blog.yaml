@@ -34,4 +34,11 @@
     "published": "2026-12-18 03:12:48"
     "fetched": "2026-12-18 05:55:23"
     "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language."
-"last_updated": "2026-12-18 05:55:23 JST"
+  "cba3737a2e0032a9a18769c1482522e4":
+    "id": "cba3737a2e0032a9a18769c1482522e4"
+    "title": "Build and refine dashboards through conversation in AWS Quick"
+    "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"
+    "published": "2026-12-18 06:02:54"
+    "fetched": "2026-12-18 09:09:07"
+    "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author."
+"last_updated": "2026-12-18 09:09:07 JST"
