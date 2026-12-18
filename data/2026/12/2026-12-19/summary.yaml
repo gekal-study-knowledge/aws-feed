@@ -1,0 +1,15 @@
+"date": "2026-12-19"
+"generated_at": "2026-12-19 06:02:16 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "aws_japan_blog"
+  - "aws_machine_learning_blog"
+  - "aws_whats_new"
+"overview": |
+  この日は 3 ソースから 4 本 (What's New 2 本、AWS ジャパンブログ 1 本、ML ブログ 1 本)。What's New では、AWS Lambda durable functions が実行の一括停止に対応した。障害や不具合で多数の durable execution を止める必要があるとき、新しい StopDurableExecutionsByFunction API を 1 回呼ぶとバックグラウンドジョブが関数のすべての実行、または関数バージョン・開始時刻の上限・実行中か一時停止中かで指定した実行を停止する。ドライランで事前に対象を確認でき、GetDurableExecutionJob と ListDurableExecutionJobs で追跡、CancelDurableExecutionJob で取り消せる。上流の障害や不良デプロイで止まった実行、旧バージョンのコードで動く実行、テストや一度きりのバックフィルの残りを片付ける用途を想定しており、durable functions が使える全商用リージョンで追加料金なしで利用できる (durable functions は最長 1 年動くマルチステップのアプリケーションや AI ワークフローを、チェックポイントと自動リトライ付きで構築する機能)。Amazon Connect Customer Global Resiliency は、リージョン切り替え時にキューに入っている顧客先行のコールバックをリンク先のリージョンに移すようになり、たとえば米国東部 (バージニア北部) で依頼されたコールバックが発信前に米国西部 (オレゴン) へ切り替わった場合はオレゴンから発信される (グローバルルーティングへのオンボードが必要)。ML ブログでは、実行経路を実行時に選ぶため費用を予測しにくい AI エージェントについて、Amazon Bedrock AgentCore Observability で推定コストをエージェント・セッション・トレース・スパン単位に割り当て、Amazon CloudWatch のコストアラームを設定し、タスクの成功率と照らしてコスト効率を評価する方法を解説するシリーズの第 1 回が掲載された。ジャパンブログは、Kiro がツールの承認、モデルカスケード、安全性ガードレールに使う 2B・9B・27B の小型意思決定モデルの学習方法として、評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確かめる方法、QK-norm ヘッドによる学習の安定化を紹介した。
+"topics":
+  - "サーバーレス: Lambda durable functions が StopDurableExecutionsByFunction API による実行の一括停止に対応 (ドライラン、ジョブの追跡・取り消し、追加料金なし)"
+  - "コンタクトセンター: Connect Customer Global Resiliency がリージョン切り替え時に顧客先行のコールバックをリンク先リージョンへ移動"
+  - "AI エージェント: Bedrock AgentCore Observability でエージェント単位のコストを可視化 (セッション・トレース・スパンへの配分、CloudWatch コストアラーム、成功率との比較)"
+  - "Kiro: ツール承認やガードレールに使う 2B / 9B / 27B の小型意思決定モデルの学習方法 (評価データの漏洩防止、合成データ、QK-norm)"
