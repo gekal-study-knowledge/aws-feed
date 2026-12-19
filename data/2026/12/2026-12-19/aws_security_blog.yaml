@@ -1,0 +1,16 @@
+"entries":
+  "014c013ba2cf73de872ad121e1c93537":
+    "id": "014c013ba2cf73de872ad121e1c93537"
+    "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment"
+    "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/"
+    "published": "2026-12-19 09:58:28"
+    "fetched": "2026-12-19 10:52:10"
+    "summary": "Threat actors, including state-linked and financially motivated groups, need far less hands-on skill at the keyboard. They pass the intrusion to an orchestrator; a control layer that plans, routes and governs tasks across a team of AI agents and their tools. A planner agent decides what to try next, and worker agents run offensive tools […]"
+  "faf9a1a8b65d6253f64955743b9d629a":
+    "id": "faf9a1a8b65d6253f64955743b9d629a"
+    "title": "Managing vulnerabilities across the software lifecycle on AWS"
+    "link": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/"
+    "published": "2026-12-19 09:55:40"
+    "fetched": "2026-12-19 10:52:10"
+    "summary": "On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]"
+"last_updated": "2026-12-19 10:52:10 JST"
