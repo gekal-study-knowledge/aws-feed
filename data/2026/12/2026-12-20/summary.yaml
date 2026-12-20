@@ -1,0 +1,12 @@
+"date": "2026-12-20"
+"generated_at": "2026-12-20 22:00:37 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 3
+"sources":
+  - "aws_japan_blog"
+"overview": |
+  この日は AWS Japan Blog の 3 本のみ。Amazon OpenSearch Service の最適化エンジンが各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせる内部構造を、インデックス作成から分散集計、ホットからウォーム、Amazon S3 Tables の Apache Iceberg テーブルまでの流れで解説した記事が目を引く。運用面では AWS Ops Agent のカスタムスキルで Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述し、Agent Space へデプロイして検証する手順が紹介され、ZS Associates が根本原因分析の時間を約 25% 短縮した事例も取り上げられた。ほかに実践女子学園中学校を迎えた Girls Meet STEM in AWS の開催報告がある。
+"topics":
+  - "分析・検索: Amazon OpenSearch Service 最適化エンジンの内部構造 (Parquet と Lucene の二重保存、分散集計、S3 Tables の Apache Iceberg テーブルへの階層化)"
+  - "運用・AI エージェント: AWS Ops Agent のカスタムスキルで Amazon EMR / Amazon MWAA のデバッグを効率化、ZS Associates で根本原因分析時間を約 25% 短縮"
+  - "イベント: Girls Meet STEM in AWS で実践女子学園中学校の生徒を迎えた開催報告"
