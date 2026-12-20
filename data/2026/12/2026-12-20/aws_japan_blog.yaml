@@ -1,0 +1,16 @@
+"entries":
+  "88165ca1e38f54b57a216dd4d0ebce61":
+    "id": "88165ca1e38f54b57a216dd4d0ebce61"
+    "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する"
+    "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
+    "published": "2026-12-20 14:07:23"
+    "fetched": "2026-12-20 14:52:07"
+    "summary": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。スキルの作成、Agent Space へのデプロイ、意図的に障害を起こした検証までの手順を説明し、根本原因分析の時間を約 25% 短縮した ZS Associates の事例も取り上げます。"
+  "166b08f78164c1a336a5c094b0b3f728":
+    "id": "166b08f78164c1a336a5c094b0b3f728"
+    "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました"
+    "link": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/"
+    "published": "2026-12-20 13:00:41"
+    "fetched": "2026-12-20 14:52:07"
+    "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]"
+"last_updated": "2026-12-20 14:52:07 JST"
