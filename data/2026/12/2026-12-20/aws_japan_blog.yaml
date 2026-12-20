@@ -13,4 +13,11 @@
     "published": "2026-12-20 13:00:41"
     "fetched": "2026-12-20 14:52:07"
     "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]"
-"last_updated": "2026-12-20 14:52:07 JST"
+  "ab4aa6a85ef266044e35b964d95d0e99":
+    "id": "ab4aa6a85ef266044e35b964d95d0e99"
+    "title": "Amazon OpenSearch Service 最適化エンジンの内部構造"
+    "link": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/"
+    "published": "2026-12-20 15:18:11"
+    "fetched": "2026-12-20 20:34:03"
+    "summary": "Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。本記事では 1 行のログを例に、インデックス作成、クエリ実行、分散集計、ホットからウォーム、Amazon S3 Tables の Apache Iceberg テーブルまでの流れを解説します。"
+"last_updated": "2026-12-20 20:34:03 JST"
