@@ -1,15 +1,17 @@
 "date": "2026-12-21"
-"generated_at": "2026-12-21 22:01:02 JST"
+"generated_at": "2026-12-22 06:01:02 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 8
+"article_count": 10
 "sources":
   - "aws_japan_blog"
 "overview": |
-  この日は AWS 日本語ブログから 8 本で、EC2 まわりのセキュリティ強化と脆弱性対応が中心でした。グローバル条件キー aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 インスタンスの認証情報を発行元インスタンスからのみ使えるよう制限する方法 (SCP と S3 バケットポリシーの例、適用すると Amazon EFS をマウントできなくなる制約あり) と、IMDSv1 が有効なインスタンスを特定して IMDSv2 のみに移行する手順が紹介されました。PHP2Shell と総称される 2026 年 10 月修正の重大な脆弱性 CVE-2026-109618 / CVE-2026-109619 (未認証でのコード実行のおそれ、PHP 8.1 以前は修正リリースなし) に対し、AWS Transform でレガシー PHP を PHP 8.4 / 8.5 に移行する方法も解説されています。ほかに、エージェント型攻撃フレームワーク ARTEX の侵入パターンと GuardDuty などによる検出・防御、NSPM-19 を踏まえた SDLC 全体の脆弱性管理、福岡のデータコラボレーションワークショップや荏原製作所様の社内イベントなどの開催報告がありました。
+  この日は AWS 日本語ブログから 10 本で、EC2 まわりのセキュリティ強化と脆弱性対応が中心でした。グローバル条件キー aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 インスタンスの認証情報を発行元インスタンスからのみ使えるよう制限する方法 (SCP と S3 バケットポリシーの例、適用すると Amazon EFS をマウントできなくなる制約あり) と、IMDSv1 が有効なインスタンスを特定して IMDSv2 のみに移行する手順が紹介されました。PHP2Shell と総称される 2026 年 10 月修正の重大な脆弱性 CVE-2026-109618 / CVE-2026-109619 (未認証でのコード実行のおそれ、PHP 8.1 以前は修正リリースなし) に対し、AWS Transform でレガシー PHP を PHP 8.4 / 8.5 に移行する方法も解説されています。ほかに、エージェント型攻撃フレームワーク ARTEX の侵入パターンと GuardDuty などによる検出・防御、NSPM-19 を踏まえた SDLC 全体の脆弱性管理、福岡のデータコラボレーションワークショップや荏原製作所様の社内イベントなどの開催報告がありました。週次まとめとして「週刊AWS – 2026/12/14週」(AWS Security Hub のコア機能が追加料金なしに、Aurora DSQL の 3 アクティブのマルチリージョンクラスターピアリングなど) と「週刊生成AI with AWS – 2026年12月14日週」(AI 駆動開発の国内事例 4 本、Kiro の validation agent など) も公開されています。
 "topics":
   - "セキュリティ: aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 認証情報の利用場所を制限 (SCP・S3 バケットポリシー例、タグによる例外、EFS マウント不可の制約)"
   - "セキュリティ: IMDSv1 有効インスタンスを Console / CLI / Config / Security Hub で特定し、MetadataNoToken メトリクスと IMDS Packet Analyzer で呼び出し元を確認して IMDSv2 のみへ移行、SCP / IAM で維持"
   - "脆弱性: PHP2Shell (CVE-2026-109618、CVE-2026-109619、2026 年 10 月修正、未認証コード実行のおそれ) — PHP 8.1 以前は修正なし、AWS Transform で PHP 8.4 / 8.5 へ移行してパッチ適用"
   - "脅威検出: ARTEX (エージェント型攻撃フレームワーク) は長期アクセスキー・IMDSv1・未パッチアプリを高速に悪用。GuardDuty 拡張脅威検出、Athena での IoC ハンティング、Network Firewall・WAF でのブロック、AWS Continuum"
   - "脆弱性管理: 2026 年 12 月発出の NSPM-19 を踏まえ、Inspector・Security Hub・GuardDuty・WAF・Network Firewall・Continuum・Transform で SDLC 全体の脆弱性を発見・緩和 (AI の修正は人が承認)"
+  - "週刊AWS (2026/12/14週): AWS Quick の Generate Analysis が自然言語での既存分析編集に対応、AWS Cost Categories が Amazon Bedrock 製品属性をサポート、AWS Security Hub がコア機能を追加料金なしで提供、SageMaker Flexible Training Plans が同一キャパシティでのトレーニングと推論に対応、Aurora DSQL が 3 アクティブのマルチリージョンクラスターピアリングをサポート"
+  - "週刊生成AI with AWS (2026年12月14日週): マーブル様・CUUSOO SYSTEM様・auエネルギー＆ライフ様・伊藤忠商事様の AI 駆動開発事例、Kiro の validation agent / Approve for me、AWS と OpenAI によるフロンティアモデル向けトレーニング環境のストレステスト、AWS Quick の Tableau・Power BI 移行スキルなど 7 件のアップデート"
   - "イベント: データコラボレーションワークショップ in 福岡、食品卸向け AI エージェント活用セミナー、荏原製作所様「第 2 回 Ebara Cloud Day」の開催報告"
