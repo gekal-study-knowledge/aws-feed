@@ -1,0 +1,15 @@
+"date": "2026-12-21"
+"generated_at": "2026-12-21 22:01:02 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 8
+"sources":
+  - "aws_japan_blog"
+"overview": |
+  この日は AWS 日本語ブログから 8 本で、EC2 まわりのセキュリティ強化と脆弱性対応が中心でした。グローバル条件キー aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 インスタンスの認証情報を発行元インスタンスからのみ使えるよう制限する方法 (SCP と S3 バケットポリシーの例、適用すると Amazon EFS をマウントできなくなる制約あり) と、IMDSv1 が有効なインスタンスを特定して IMDSv2 のみに移行する手順が紹介されました。PHP2Shell と総称される 2026 年 10 月修正の重大な脆弱性 CVE-2026-109618 / CVE-2026-109619 (未認証でのコード実行のおそれ、PHP 8.1 以前は修正リリースなし) に対し、AWS Transform でレガシー PHP を PHP 8.4 / 8.5 に移行する方法も解説されています。ほかに、エージェント型攻撃フレームワーク ARTEX の侵入パターンと GuardDuty などによる検出・防御、NSPM-19 を踏まえた SDLC 全体の脆弱性管理、福岡のデータコラボレーションワークショップや荏原製作所様の社内イベントなどの開催報告がありました。
+"topics":
+  - "セキュリティ: aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 認証情報の利用場所を制限 (SCP・S3 バケットポリシー例、タグによる例外、EFS マウント不可の制約)"
+  - "セキュリティ: IMDSv1 有効インスタンスを Console / CLI / Config / Security Hub で特定し、MetadataNoToken メトリクスと IMDS Packet Analyzer で呼び出し元を確認して IMDSv2 のみへ移行、SCP / IAM で維持"
+  - "脆弱性: PHP2Shell (CVE-2026-109618、CVE-2026-109619、2026 年 10 月修正、未認証コード実行のおそれ) — PHP 8.1 以前は修正なし、AWS Transform で PHP 8.4 / 8.5 へ移行してパッチ適用"
+  - "脅威検出: ARTEX (エージェント型攻撃フレームワーク) は長期アクセスキー・IMDSv1・未パッチアプリを高速に悪用。GuardDuty 拡張脅威検出、Athena での IoC ハンティング、Network Firewall・WAF でのブロック、AWS Continuum"
+  - "脆弱性管理: 2026 年 12 月発出の NSPM-19 を踏まえ、Inspector・Security Hub・GuardDuty・WAF・Network Firewall・Continuum・Transform で SDLC 全体の脆弱性を発見・緩和 (AI の修正は人が承認)"
+  - "イベント: データコラボレーションワークショップ in 福岡、食品卸向け AI エージェント活用セミナー、荏原製作所様「第 2 回 Ebara Cloud Day」の開催報告"
