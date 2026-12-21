@@ -1,0 +1,9 @@
+"entries":
+  "9873cd1d00a4993835ac29da5ba44170":
+    "id": "9873cd1d00a4993835ac29da5ba44170"
+    "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/"
+    "published": "2026-12-22 04:35:43"
+    "fetched": "2026-12-22 08:25:49"
+    "summary": "<p><b>Bulletin ID:</b> 2026-237-AWS<br /> <b>Publication Date:</b> 12/21/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS.</p> \n<p>We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5. This issue might allow an actor who controls content the agent processes to create resources, including IAM roles, in the user's AWS account. The actor might also be able to change the CloudFront Function that serves the deployed website. This issue affects servers started with the --allow-write option, which the README's recommended configuration enables. </p> \n<p><b>Impacted versions:</b> &lt; 0.2.5</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-237-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-22 08:25:49 JST"

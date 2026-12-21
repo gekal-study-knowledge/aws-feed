@@ -1,0 +1,16 @@
+"entries":
+  "aded325c88dbf7a15e97de394af0c045":
+    "id": "aded325c88dbf7a15e97de394af0c045"
+    "title": "Amazon Scholar が自動推論で 100 年近く前の幾何学の問題を解決"
+    "link": "https://aws.amazon.com/jp/blogs/news/amazon-scholar-solves-century-old-problem-with-automated-reasoning/"
+    "published": "2026-12-22 08:24:21"
+    "fetched": "2026-12-22 08:25:48"
+    "summary": "本記事では、Amazon Scholar でカーネギーメロン大学教授の Marijn Heule が、ベルリン工科大学の Manfred Scheucher 氏とともに、100 年近く前に提起された幾何学の「ハッピーエンド問題」の未解決ケースを解決した成果を紹介します。SAT ソルバーによる自動推論を用いて、平面上でどの 3 点も同一直線上にない 30 点があれば、そのうちの 6 点を頂点とし、残りの点を内部に含まない凸六角形が必ず存在することを証明した手法を解説します。あわせて、Heule が AWS の同僚と開発したストリーミング方式のインフラストラクチャも取り上げます。この方式により、元の求解時間に対する証明チェックのオーバーヘッドは、100%～200% から 10% 程度に削減されます。"
+  "aaad56a8ebd8d99ac46abec6d5cf253e":
+    "id": "aaad56a8ebd8d99ac46abec6d5cf253e"
+    "title": "Landing Zone Accelerator on AWS の Universal Configuration と LZA Compliance Workbook のご紹介"
+    "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/"
+    "published": "2026-12-22 08:23:38"
+    "fetched": "2026-12-22 08:25:48"
+    "summary": "Landing Zone Accelerator on AWS (LZA) の最新サンプルセキュリティベースライン「Universal Configuration」と、AWS Artifact で利用可能な「LZA Compliance Workbook」を紹介します。LZA Compliance Workbook には、NIST 800-53 Rev5、ISO-27001、HIPAA など 27 のフレームワークに対する詳細なコントロールマッピングが含まれています。今回の更新では、ワークブックの最新版 (v1.4.0) を参照するとともに、新しい Controls Acceptance Testing Suite (CATS) を紹介しています。CATS を使用すると、セキュリティベースラインが実装されていることをオンデマンドで証明し、OSCAL などの形式でレポートを生成できます。"
+"last_updated": "2026-12-22 08:25:48 JST"

@@ -1,0 +1,16 @@
+"entries":
+  "596dd73919a67d69f9c2b0a97dce2e76":
+    "id": "596dd73919a67d69f9c2b0a97dce2e76"
+    "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope"
+    "link": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/"
+    "published": "2026-12-22 03:41:58"
+    "fetched": "2026-12-22 08:25:49"
+    "summary": "Amazon Web Services (AWS) is pleased to announce the successful completion of the 2026 Cloud Computing Compliance Criteria Catalogue (C5) attestation cycle, with 186 services and two additional AWS Regions in scope. This alignment with C5 requirements demonstrates our ongoing commitment to meeting the heightened expectations for cloud service providers. AWS customers can run their […]"
+  "ebfe240fe2f66d9abdc8d91b9a570a52":
+    "id": "ebfe240fe2f66d9abdc8d91b9a570a52"
+    "title": "Introducing the new rule management experience in the AWS WAF console"
+    "link": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/"
+    "published": "2026-12-22 02:03:46"
+    "fetched": "2026-12-22 08:25:49"
+    "summary": "Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing. As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes […]"
+"last_updated": "2026-12-22 08:25:49 JST"
