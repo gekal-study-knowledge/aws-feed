@@ -1,0 +1,16 @@
+"date": "2026-12-23"
+"generated_at": "2026-12-23 06:01:23 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 7
+"sources":
+  - "aws_machine_learning_blog"
+  - "aws_security_blog"
+  - "aws_security_bulletins"
+  - "aws_whats_new"
+"overview": |
+  この日は 4 ソースから 7 本 (ML ブログ 3 本、What's New 2 本、セキュリティブログ 1 本、セキュリティ速報 1 本)。セキュリティ速報では CVE-2026-158040 (2026-238-AWS) が公開された。ML モデルの読み込み・実行に使う AWS のオープンソース Java フレームワーク Deep Java Library (DJL) のバージョン 0.7.0 から 0.38.0 のモデル読み込みコンポーネントで、プリコンパイル済みの Java クラスや JAR ファイルを同梱したモデルパッケージを読み込むとそれらのクラスを読み込んで初期化するため、モデルパッケージを提供できる相手がモデルを読み込むプロセス内で任意のコードを実行できるおそれがある (影響: 0.7.0 以上 0.39.0 未満)。セキュリティブログでは、2025 年 10 月 1 日から 2026 年 9 月 30 日までの 12 か月間・188 サービスを対象とする Fall 2026 の SOC 1・2・3 レポートが公開された。What's New では、Amazon RDS for PostgreSQL が RDS 延長サポートのマイナーバージョン 13.23-rds.20261112、12.22-rds.20261113、11.22-rds.20261202 を発表した (延長サポートは標準サポート終了後も最大 3 年間、重大な CVE とバグの修正を提供し、Blue/Green デプロイ・インプレースアップグレード・スナップショットからの復元でアップグレードできる)。また Amazon EFS を基盤に S3 のデータへファイルシステムとしてアクセスできる共有ファイルシステム Amazon S3 Files が AWS European Sovereign Cloud で利用可能になった。ML ブログでは、Agent Toolkit for AWS の migrating-evaluators-to-agentcore スキルが既存のカスタム評価器を Amazon Bedrock AgentCore Evaluations へ移行し、評価器ごとにデプロイ経路を割り当ててハンドラーを生成し、AWS CDK でパッケージ化して元のスコアと照合して検証すること、社内法務チーム向けに AWS Quick の Harvey Legal AI コネクタで Harvey Vaults やリサーチ用ナレッジソースから引用付きの回答を得て業務データと組み合わせ、国境をまたぐ税務メモと複数契約の条項レビューの 2 つのエージェント型ワークフローを再利用可能な Skill として保存する方法、AWS と SAP が Amazon Nova Forge で Amazon Nova 2 Lite を ABAP と SAP Ariba のコードベース向けに継続事前学習と教師ありファインチューニングの 2 段階で事後学習し、稼働中の SAP システムで実行ベースの評価を行った事例が紹介された。
+"topics":
+  - "セキュリティ速報: CVE-2026-158040 (2026-238-AWS) Deep Java Library (DJL) 0.7.0〜0.38.0 で、プリコンパイル済みクラスや JAR を同梱したモデルパッケージの読み込みにより任意コード実行のおそれ (0.39.0 で修正)"
+  - "コンプライアンス: Fall 2026 SOC 1・2・3 レポートを公開 (188 サービス、2025-10-01〜2026-09-30 の 12 か月)"
+  - "データベース・ストレージ: RDS for PostgreSQL 延長サポートのマイナーバージョン 13.23-rds.20261112 / 12.22-rds.20261113 / 11.22-rds.20261202、Amazon S3 Files が AWS European Sovereign Cloud で利用可能に"
+  - "機械学習: カスタム評価器を AgentCore Evaluations へ移行するスキル、AWS Quick と Harvey による法務向けエージェント型ワークフロー、SAP が Nova Forge で Nova 2 Lite を ABAP / SAP Ariba 向けに事後学習"
