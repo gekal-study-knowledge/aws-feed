@@ -1,11 +1,12 @@
 "date": "2026-12-21"
-"generated_at": "2026-12-22 06:01:02 JST"
+"generated_at": "2026-12-22 22:02:25 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 10
+"article_count": 13
 "sources":
   - "aws_japan_blog"
+  - "aws_whats_new"
 "overview": |
-  この日は AWS 日本語ブログから 10 本で、EC2 まわりのセキュリティ強化と脆弱性対応が中心でした。グローバル条件キー aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 インスタンスの認証情報を発行元インスタンスからのみ使えるよう制限する方法 (SCP と S3 バケットポリシーの例、適用すると Amazon EFS をマウントできなくなる制約あり) と、IMDSv1 が有効なインスタンスを特定して IMDSv2 のみに移行する手順が紹介されました。PHP2Shell と総称される 2026 年 10 月修正の重大な脆弱性 CVE-2026-109618 / CVE-2026-109619 (未認証でのコード実行のおそれ、PHP 8.1 以前は修正リリースなし) に対し、AWS Transform でレガシー PHP を PHP 8.4 / 8.5 に移行する方法も解説されています。ほかに、エージェント型攻撃フレームワーク ARTEX の侵入パターンと GuardDuty などによる検出・防御、NSPM-19 を踏まえた SDLC 全体の脆弱性管理、福岡のデータコラボレーションワークショップや荏原製作所様の社内イベントなどの開催報告がありました。週次まとめとして「週刊AWS – 2026/12/14週」(AWS Security Hub のコア機能が追加料金なしに、Aurora DSQL の 3 アクティブのマルチリージョンクラスターピアリングなど) と「週刊生成AI with AWS – 2026年12月14日週」(AI 駆動開発の国内事例 4 本、Kiro の validation agent など) も公開されています。
+  この日は 2 ソースから 13 本 (AWS ジャパンブログ 10 本、What's New 3 本) で、ジャパンブログはEC2 まわりのセキュリティ強化と脆弱性対応が中心でした。グローバル条件キー aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 インスタンスの認証情報を発行元インスタンスからのみ使えるよう制限する方法 (SCP と S3 バケットポリシーの例、適用すると Amazon EFS をマウントできなくなる制約あり) と、IMDSv1 が有効なインスタンスを特定して IMDSv2 のみに移行する手順が紹介されました。PHP2Shell と総称される 2026 年 10 月修正の重大な脆弱性 CVE-2026-109618 / CVE-2026-109619 (未認証でのコード実行のおそれ、PHP 8.1 以前は修正リリースなし) に対し、AWS Transform でレガシー PHP を PHP 8.4 / 8.5 に移行する方法も解説されています。ほかに、エージェント型攻撃フレームワーク ARTEX の侵入パターンと GuardDuty などによる検出・防御、NSPM-19 を踏まえた SDLC 全体の脆弱性管理、福岡のデータコラボレーションワークショップや荏原製作所様の社内イベントなどの開催報告がありました。週次まとめとして「週刊AWS – 2026/12/14週」(AWS Security Hub のコア機能が追加料金なしに、Aurora DSQL の 3 アクティブのマルチリージョンクラスターピアリングなど) と「週刊生成AI with AWS – 2026年12月14日週」(AI 駆動開発の国内事例 4 本、Kiro の validation agent など) も公開されています。 あわせて What's New が 3 本遅れて届きました。Amazon SQS は 1 メッセージあたりのメッセージ属性の上限を 10 から 100 に引き上げ (スタンダードキューと FIFO キューの両方。raw message delivery を有効にした SQS 宛ての Amazon SNS サブスクリプションも 100 まで対応)、識別子・ルーティング情報・トレースデータなどのメタデータを本文と別に持たせやすくなりました。Amazon WorkSpaces Applications は、BYOL の Windows Desktop OS (Windows 11 など) のワークロードで AWS PrivateLink に対応し、従来はパブリックインターネットや複雑な VPN が必要だった通信を AWS ネットワーク内に留めたままアプリケーションをストリーミングできます。AWS Storage Gateway は、Amazon S3 File Gateway と Microsoft Active Directory の間の LDAP over TLS (LDAPS) に対応し (SMB ファイル共有)、ゲートウェイとドメインコントローラー間のディレクトリ通信を暗号化します。顧客が提供した CA が署名した証明書を持つドメインコントローラーだけを信頼し、今後のドメイン参加すべてに LDAPS を強制でき、CA 証明書の期限切れ 30 日前にはヘルス通知が送られます。
 "topics":
   - "セキュリティ: aws:ec2InstanceSourceVPC / aws:ec2InstanceSourcePrivateIPv4 で EC2 認証情報の利用場所を制限 (SCP・S3 バケットポリシー例、タグによる例外、EFS マウント不可の制約)"
   - "セキュリティ: IMDSv1 有効インスタンスを Console / CLI / Config / Security Hub で特定し、MetadataNoToken メトリクスと IMDS Packet Analyzer で呼び出し元を確認して IMDSv2 のみへ移行、SCP / IAM で維持"
@@ -15,3 +16,4 @@
   - "週刊AWS (2026/12/14週): AWS Quick の Generate Analysis が自然言語での既存分析編集に対応、AWS Cost Categories が Amazon Bedrock 製品属性をサポート、AWS Security Hub がコア機能を追加料金なしで提供、SageMaker Flexible Training Plans が同一キャパシティでのトレーニングと推論に対応、Aurora DSQL が 3 アクティブのマルチリージョンクラスターピアリングをサポート"
   - "週刊生成AI with AWS (2026年12月14日週): マーブル様・CUUSOO SYSTEM様・auエネルギー＆ライフ様・伊藤忠商事様の AI 駆動開発事例、Kiro の validation agent / Approve for me、AWS と OpenAI によるフロンティアモデル向けトレーニング環境のストレステスト、AWS Quick の Tableau・Power BI 移行スキルなど 7 件のアップデート"
   - "イベント: データコラボレーションワークショップ in 福岡、食品卸向け AI エージェント活用セミナー、荏原製作所様「第 2 回 Ebara Cloud Day」の開催報告"
+  - "What's New: Amazon SQS のメッセージ属性の上限を 10 から 100 に (スタンダード / FIFO、raw message delivery の SNS サブスクリプションも対応)、WorkSpaces Applications が BYOL の Windows Desktop OS で PrivateLink に対応、Storage Gateway の S3 File Gateway が Active Directory との LDAPS に対応 (CA 証明書の期限 30 日前に通知)"
