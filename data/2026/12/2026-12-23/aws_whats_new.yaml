@@ -1,0 +1,16 @@
+"entries":
+  "6d397dfccbc7d78a04eee96aba700884":
+    "id": "6d397dfccbc7d78a04eee96aba700884"
+    "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud"
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/"
+    "published": "2026-12-23 03:24:00"
+    "fetched": "2026-12-23 05:10:04"
+    "summary": "<p>Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3.</p> \n<p>For a full list of AWS Regions where Amazon S3 Files is available, visit the <a href=\"https://builder.aws.com/build/capabilities\">AWS Capabilities tool</a>. To learn more, visit the <a href=\"https://aws.amazon.com/s3/features/files/\">product</a> and <a href=\"https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-files.html\">documentation</a> pages.</p>"
+  "4fdec1fd53c15d3832d31b3fd900555d":
+    "id": "4fdec1fd53c15d3832d31b3fd900555d"
+    "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202"
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/"
+    "published": "2026-12-23 02:00:00"
+    "fetched": "2026-12-23 05:10:04"
+    "summary": "<p><a href=\"https://aws.amazon.com/rds/postgresql/\" target=\"_blank\">Amazon Relational Database Service (RDS) for PostgreSQL</a> announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202.</p> \n<p><a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support.html\" target=\"_blank\">Amazon RDS Extended Support</a> provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version.</p> \n<p>You can upgrade your database using <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments.html\" target=\"_blank\">Amazon RDS Blue/Green Deployments</a>, in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the <a href=\"https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.PostgreSQL.html\" target=\"_blank\">Amazon RDS for PostgreSQL User Guide</a>.</p> \n<p>Amazon RDS for PostgreSQL makes it simple to set up, operate, and scale PostgreSQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the <a href=\"https://console.aws.amazon.com/rds/\" target=\"_blank\">Amazon RDS Management Console</a> or by using the AWS Command Line Interface (AWS CLI).</p>"
+"last_updated": "2026-12-23 05:10:04 JST"

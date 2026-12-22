@@ -1,0 +1,9 @@
+"entries":
+  "72794c3bc6539170220005c0f5d6a57a":
+    "id": "72794c3bc6539170220005c0f5d6a57a"
+    "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/"
+    "published": "2026-12-23 05:08:42"
+    "fetched": "2026-12-23 05:10:05"
+    "summary": "<p><b>Bulletin ID:</b> 2026-238-AWS<br /> <b>Publication Date:</b> 12/22/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>Deep Java Library (DJL) is an open-source Java framework from AWS for loading and running machine learning models.</p> \n<p>We identified CVE-2026-158040, an issue in the model loading component of Deep Java Library (DJL) versions 0.7.0 through 0.38.0. When DJL loads a model package that bundles precompiled Java classes or JAR files, it loads and initializes those classes, which might allow an actor who can supply a model package to execute arbitrary code in the process that loads the model. </p> \n<p><b>Impacted versions:</b> &gt;= 0.7.0 AND &lt; 0.39.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-238-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-23 05:10:05 JST"
