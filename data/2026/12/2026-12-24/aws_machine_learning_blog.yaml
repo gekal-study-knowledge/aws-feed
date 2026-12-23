@@ -1,0 +1,9 @@
+"entries":
+  "0bff1a1ea2a8ae7bdcd2c5b7f5f8aace":
+    "id": "0bff1a1ea2a8ae7bdcd2c5b7f5f8aace"
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+    "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"
+    "published": "2026-12-24 01:21:50"
+    "fetched": "2026-12-24 05:25:44"
+    "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish."
+"last_updated": "2026-12-24 05:25:44 JST"
