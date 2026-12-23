@@ -1,0 +1,13 @@
+"date": "2026-12-24"
+"generated_at": "2026-12-24 06:01:57 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "aws_machine_learning_blog"
+  - "aws_whats_new"
+"overview": |
+  この日は 2 ソースから 4 本 (What's New 3 本、ML ブログ 1 本)。What's New では、Amazon Aurora PostgreSQL 互換エディションが PostgreSQL 18.7・17.12・16.16・15.20・14.25 に対応した。PostgreSQL コミュニティのバグ修正と Aurora 固有の改善を含み、リリースノートに記載された CVE への対処のため最新のマイナーバージョンへのアップグレードが推奨されている。自動マイナーバージョンアップグレードでメンテナンスウィンドウ中に更新でき、AWS Organizations の Upgrade Rollout Policy で優先度の低い環境から段階的に適用できる。Graviton5 搭載のインスタンスもリージョンを広げ、C9g が欧州 (ストックホルム、ロンドン) と米国西部 (北カリフォルニア)、M9g が欧州 (ストックホルム、ロンドン、パリ) で利用可能になった (Graviton4 の C8g / M8g 比で性能最大 25% 向上、データベース最大 30% 高速、第 6 世代 Nitro System 上で Nitro Isolation Engine を搭載)。ML ブログでは、AWS Quick の BI 移行機能が紹介された。既存の Tableau や Power BI のダッシュボードを Quick chat での 1 回の会話から Quick Sight の分析として作り直すもので、ファイルをアップロードするか接続済みアカウントから選び、移行計画を承認すると、動く分析と、移行できたもの・近似したもの・手作業で仕上げるものをまとめたレポートが得られる。
+"topics":
+  - "データベース: Aurora PostgreSQL が 18.7 / 17.12 / 16.16 / 15.20 / 14.25 に対応 (CVE 対処のため最新マイナーへの更新を推奨、Organizations の Upgrade Rollout Policy で段階適用)"
+  - "コンピューティング: Graviton5 の C9g が欧州 (ストックホルム、ロンドン) と米国西部 (北カリフォルニア)、M9g が欧州 (ストックホルム、ロンドン、パリ) で利用可能に"
+  - "BI: AWS Quick の BI 移行で Tableau / Power BI のダッシュボードを Quick chat から Quick Sight の分析に作り直し、移行結果のレポートも出力"
