@@ -6,4 +6,11 @@
     "published": "2026-12-23 03:52:55"
     "fetched": "2026-12-23 05:10:05"
     "summary": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment […]"
-"last_updated": "2026-12-23 05:10:05 JST"
+  "606290f80e99c1d80886e9c17a2fc3ba":
+    "id": "606290f80e99c1d80886e9c17a2fc3ba"
+    "title": "Inside the new architecture behind AWS Continuum for Penetration Testing"
+    "link": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/"
+    "published": "2026-12-23 06:01:44"
+    "fetched": "2026-12-23 09:58:56"
+    "summary": "AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security boundaries. It is designed to report a finding only after validation […]"
+"last_updated": "2026-12-23 09:58:56 JST"

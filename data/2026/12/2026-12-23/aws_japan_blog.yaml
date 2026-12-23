@@ -1,0 +1,16 @@
+"entries":
+  "85bf353fe4305bd7a1fdf7dd31281a78":
+    "id": "85bf353fe4305bd7a1fdf7dd31281a78"
+    "title": "AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組み"
+    "link": "https://aws.amazon.com/jp/blogs/news/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/"
+    "published": "2026-12-23 08:22:37"
+    "fetched": "2026-12-23 09:58:56"
+    "summary": "本記事では、AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組みと、その効果の測定方法を紹介します。新しいアーキテクチャでは、脆弱性クラスごとに作業を分割する代わりに、エージェントがアプリケーションに基づいて脅威仮説を立てます。ラウンドごとに得た知見を次のラウンドに反映し、検出結果の候補は報告前に検証します。社内ベンチマークでは、同じモデルを使い、ソースコードを提供せずに比較したところ、既知の脆弱性の検出率は以前のアーキテクチャで 54%、新しいアーキテクチャで 70% でした。新しいアーキテクチャにソースコードを提供した場合は 81% でした。"
+  "0d028f8917d0de0e887a1d9b6901217f":
+    "id": "0d028f8917d0de0e887a1d9b6901217f"
+    "title": "188 のサービスを対象とする 2026 年秋の SOC 1、2、3 レポートの提供を開始"
+    "link": "https://aws.amazon.com/jp/blogs/news/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/"
+    "published": "2026-12-23 08:22:16"
+    "fetched": "2026-12-23 09:58:56"
+    "summary": "AWS は、2026 年秋の System and Organization Controls (SOC) 1、2、3 レポートの提供を開始しました。これらのレポートは、2025 年 10 月 1 日～2026 年 9 月 30 日の 12 か月間にわたって 188 のサービスを対象としており、1 年間を通じた保証をお客様に提供します。お客様は、AWS のコンプライアンスレポートにオンデマンドでアクセスできるセルフサービスポータルである AWS Artifact からレポートをダウンロードできます。SOC 3 レポートは一般にも公開されています。本記事では、レポートの対象範囲と入手方法を紹介します。"
+"last_updated": "2026-12-23 09:58:56 JST"

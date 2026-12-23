@@ -1,0 +1,9 @@
+"entries":
+  "ee3703c699b2b63fa0024a524a39d0c2":
+    "id": "ee3703c699b2b63fa0024a524a39d0c2"
+    "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/"
+    "published": "2026-12-23 06:07:23"
+    "fetched": "2026-12-23 09:58:57"
+    "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS."
+"last_updated": "2026-12-23 09:58:57 JST"

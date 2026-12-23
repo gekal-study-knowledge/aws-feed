@@ -1,0 +1,9 @@
+"entries":
+  "3344310c505c9a0ec597c93397b71c2f":
+    "id": "3344310c505c9a0ec597c93397b71c2f"
+    "title": "Using CloudEvents with the Amazon EventBridge Custom event bus"
+    "link": "https://aws.amazon.com/blogs/compute/using-cloudevents-with-the-amazon-eventbridge-custom-event-bus/"
+    "published": "2026-12-23 06:05:11"
+    "fetched": "2026-12-23 09:58:58"
+    "summary": "Amazon EventBridge enhanced custom event bus is now generally available. This post shows how to use CloudEvents on the Custom event bus with the AWS CLI: create a bus and Subscriber, publish a structured-mode CloudEvent, then filter and transform events with JSONata."
+"last_updated": "2026-12-23 09:58:58 JST"
