@@ -1,0 +1,9 @@
+"entries":
+  "ca2eb833120e8794ba026709c407dbc6":
+    "id": "ca2eb833120e8794ba026709c407dbc6"
+    "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud"
+    "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+    "published": "2026-12-24 06:49:43"
+    "fetched": "2026-12-24 10:07:06"
+    "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK assembly, or Terraform plan before you deploy."
+"last_updated": "2026-12-24 10:07:06 JST"
