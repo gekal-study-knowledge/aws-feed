@@ -20,4 +20,11 @@
     "published": "2026-12-24 06:52:19"
     "fetched": "2026-12-24 10:07:06"
     "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session."
-"last_updated": "2026-12-24 10:07:06 JST"
+  "2a74193c1ab2997ae11cc39514365358":
+    "id": "2a74193c1ab2997ae11cc39514365358"
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    "published": "2026-12-24 10:38:04"
+    "fetched": "2026-12-24 17:14:23"
+    "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+"last_updated": "2026-12-24 17:14:23 JST"
