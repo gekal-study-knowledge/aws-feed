@@ -55,4 +55,11 @@
     "published": "2026-12-25 13:30:58"
     "fetched": "2026-12-25 18:50:31"
     "summary": "Amazon Aurora DSQL は、あらゆる規模で最高レベルの可用性とパフォーマンスを実現するように設計された、サーバーレスの分散 SQL データベースです。Aurora DSQL は最速のマルチリージョン読み取りと書き込みを提供するため、リージョンをまたいだ低レイテンシーのアクセスが必要なグローバル分散アプリケーションに最適です。PostgreSQL や MySQL のデータベースから Aurora DSQL への移行を検討している多くのお客様から、スキーマ分析、互換性評価、データ移行を自動化できるインテリジェントなツールが必要だという声をいただいています。このニーズに応えるため、本記事では Aurora DSQL 移行アシスタントを紹介します。これはエージェントベースのリファレンス実装で、Kiro と Amazon Bedrock AgentCore を Strands Agents と組み合わせて使い、複雑な移行を合理化・自動化されたワークフローに変える方法を示します。"
-"last_updated": "2026-12-25 18:50:31 JST"
+  "b049ba12fbf85d3a298c22bdce2de9e1":
+    "id": "b049ba12fbf85d3a298c22bdce2de9e1"
+    "title": "【LEAP by AWS ジャパン】2026年12月24日時点「AWS 地域創生サポーター」認定企業の一覧"
+    "link": "https://aws.amazon.com/jp/blogs/news/leap-supporters/"
+    "published": "2026-12-25 22:13:13"
+    "fetched": "2026-12-26 02:00:36"
+    "summary": "【LEAP by AWS ジャパン】「AWS 地域創生サポーター」認定企業を発表 ※2026年12月24日現在 […]"
+"last_updated": "2026-12-26 02:00:36 JST"
