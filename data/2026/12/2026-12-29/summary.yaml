@@ -1,0 +1,15 @@
+"date": "2026-12-29"
+"generated_at": "2026-12-29 06:01:22 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 5
+"sources":
+  - "aws_machine_learning_blog"
+  - "aws_whats_new"
+"overview": |
+  この日は 2 ソースから 5 本で、Amazon Bedrock まわりのエージェントとモデル運用が中心でした。Amazon Bedrock Managed Agents for OpenAI (BMA) がプレビューとして紹介され、OpenAI の Codex エージェントループを Amazon Bedrock 上のマネージド機能として動かせます。推論とセッション状態は Amazon Bedrock に、ツールの実行は利用者が管理するコンピューティングに置いたまま、ステートフルで長時間動くエージェントを構築・実行できます。モデル運用では、Bedrock の基盤モデルが公開されている Active・Legacy・End-of-Life のライフサイクルに従う前提で、設計段階から備える方法が解説されました。モデルとリージョンの棚卸し、モデル ID の設定値化、常設の評価ハーネス、事前検証済みのフォールバックを用意することを勧めています。事例では、WEX が AWS プロフェッショナルサービスと Amazon Bedrock AgentCore 上に、ID を認識する共有 MCP ゲートウェイを構築しました。約 6,500 人と増え続ける AI エージェントが、Okta 認証のもとで Jira・GitHub・Splunk などの社内システムに統制されたアクセスを持ち、すべての操作が名前付きの ID に紐づきます。AWS Quick は AWS GovCloud (US-West) で Flows (チャットで説明した手順を自動化してオンデマンドまたはスケジュール実行)、research (引用付きの詳細レポート)、強化されたチャットエージェント (協調・スキル・ブラウザを閉じても継続)、新しい Web 体験を提供開始しました。Microsoft 365 GCC High との接続にも対応し、データとモデル推論は同リージョン内にとどまります。AWS IoT Core はカスタムドメインで ECDSA P-384 のサーバー証明書に対応しました。これまでの RSA 2048 (112 ビット強度) と ECDSA P-256 (128 ビット強度) に加え、192 ビット強度の証明書を ACM から使えます。切り替え前にデバイスの TLS ライブラリが P-384 に対応しているか確認が必要で、IoT Core の全リージョンで追加料金なしで利用できます。
+"topics":
+  - "生成 AI: Amazon Bedrock Managed Agents for OpenAI (BMA) がプレビュー、Codex エージェントループをマネージドで実行しツール実行は自前のコンピューティングに"
+  - "生成 AI: Bedrock 基盤モデルの Active・Legacy・End-of-Life ライフサイクルへの備え (リージョン別棚卸し、モデル ID の設定化、評価ハーネス、フォールバック)"
+  - "事例: WEX が Bedrock AgentCore で ID 認識型の共有 MCP ゲートウェイを構築、約 6,500 人とエージェントが Okta 認証で Jira・GitHub・Splunk に接続"
+  - "GovCloud: AWS Quick の Flows・research・強化チャットエージェント・新 Web 体験が AWS GovCloud (US-West) で提供、Microsoft 365 GCC High 連携"
+  - "IoT: AWS IoT Core のカスタムドメインが ECDSA P-384 サーバー証明書 (192 ビット強度) に対応、全リージョン・追加料金なし"
