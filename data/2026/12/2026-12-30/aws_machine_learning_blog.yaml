@@ -1,0 +1,16 @@
+"entries":
+  "d395bd7221a332d6e574d4e31d629b29":
+    "id": "d395bd7221a332d6e574d4e31d629b29"
+    "title": "Reuse Layer: What compounds when AI engineers leave the room"
+    "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/"
+    "published": "2026-12-30 01:52:04"
+    "fetched": "2026-12-30 04:45:51"
+    "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists."
+  "03cf2a90b16fceee0bac936138637636":
+    "id": "03cf2a90b16fceee0bac936138637636"
+    "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+    "published": "2026-12-30 01:50:05"
+    "fetched": "2026-12-30 04:45:51"
+    "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant."
+"last_updated": "2026-12-30 04:45:51 JST"

@@ -1,0 +1,9 @@
+"entries":
+  "6db24a2244a7634894f4ddd83b486047":
+    "id": "6db24a2244a7634894f4ddd83b486047"
+    "title": "Run an always-on coding agent with Kiro Crew on Amazon Lightsail"
+    "link": "https://aws.amazon.com/blogs/compute/run-an-always-on-coding-agent-with-kiro-crew-on-amazon-lightsail/"
+    "published": "2026-12-30 01:39:47"
+    "fetched": "2026-12-30 04:45:51"
+    "summary": "Run an always-on coding agent on Amazon Lightsail with the Kiro Crew blueprint. Starting where the quick start guide ends, you attach a static IP, set the firewall and security rules, connect GitHub, and schedule recurring pull request reviews the agent runs while your laptop is closed."
+"last_updated": "2026-12-30 04:45:51 JST"
