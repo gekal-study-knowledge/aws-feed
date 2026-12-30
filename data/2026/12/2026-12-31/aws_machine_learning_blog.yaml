@@ -13,4 +13,11 @@
     "published": "2026-12-31 01:30:52"
     "fetched": "2026-12-31 01:51:00"
     "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop."
-"last_updated": "2026-12-31 01:51:00 JST"
+  "a39f9b27deca387f4e5c5ca37f1ce2a1":
+    "id": "a39f9b27deca387f4e5c5ca37f1ce2a1"
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+    "published": "2026-12-31 04:26:23"
+    "fetched": "2026-12-31 07:39:34"
+    "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server."
+"last_updated": "2026-12-31 07:39:34 JST"

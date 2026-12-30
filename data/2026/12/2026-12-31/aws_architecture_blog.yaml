@@ -1,0 +1,23 @@
+"entries":
+  "74f91bdb0a6b1a0fff4dc5025341d3d4":
+    "id": "74f91bdb0a6b1a0fff4dc5025341d3d4"
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3"
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/"
+    "published": "2026-12-31 03:16:58"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructure as code before it ships."
+  "69711138c05eafdf32eebcefc51ad0e3":
+    "id": "69711138c05eafdf32eebcefc51ad0e3"
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2"
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/"
+    "published": "2026-12-31 03:16:43"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment."
+  "d3bce9198e6b97f2fa73cb45b9cd686a":
+    "id": "d3bce9198e6b97f2fa73cb45b9cd686a"
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1"
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/"
+    "published": "2026-12-31 03:16:26"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization profiles so your recommendations stay relevant from day one."
+"last_updated": "2026-12-31 07:39:33 JST"

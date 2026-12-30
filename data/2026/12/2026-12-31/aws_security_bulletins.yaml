@@ -1,0 +1,23 @@
+"entries":
+  "45f10eecbea089d9f3a0baf9a8967a9d":
+    "id": "45f10eecbea089d9f3a0baf9a8967a9d"
+    "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/"
+    "published": "2026-12-31 04:43:52"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "<p><b>Bulletin ID:</b> 2026-239-AWS<br /> <b>Publication Date:</b> 12/30/2026 11:30 AM PST</p> \n<p><b>Description:</b></p> \n<p>FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors.</p> \n<p>We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions V11.3.0 through V11.3.3. The port did not check that the caller of a supervisor call reserved for kernel use was privileged. On MPU-enabled builds, an unprivileged task might use this supervisor call to overwrite privileged kernel memory outside its assigned regions.</p> \n<p><b>Impacted versions:</b> FreeRTOS-Kernel &gt;=V11.3.0, &lt;=V11.3.3 (Arm Cortex-R82 port with MPU enabled)</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-239-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "3cc73e184dfc791b9463736f602dda49":
+    "id": "3cc73e184dfc791b9463736f602dda49"
+    "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/"
+    "published": "2026-12-31 05:05:33"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "<p><b>Bulletin ID:</b> 2026-240-AWS<br /> <b>Publication Date:</b> 12/30/2026 12:00 PM PST</p> \n<p><b>Description:</b></p> \n<p>The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar.</p> \n<p>We identified CVE-2026-156608, an issue in the web experience auto-discovery feature of the Amazon Q Business browser extension for Chrome and Firefox. The extension did not verify that a discovered web experience belonged to an AWS domain, so a crafted web page could be presented to the user as a trusted Amazon Q Business web experience. If the user selected that page and signed in, an actor who controls the page might obtain the credentials issued for the user's Amazon Q Business session and access the data that user is entitled to.</p> \n<p><b>Impacted versions:</b> &lt; 1.0.2003.0</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-240-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+  "4857cc9d309b77d5a927f1dedbbfefd4":
+    "id": "4857cc9d309b77d5a927f1dedbbfefd4"
+    "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin"
+    "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/"
+    "published": "2026-12-31 05:57:17"
+    "fetched": "2026-12-31 07:39:33"
+    "summary": "<p><b>Bulletin ID:</b> 2026-241-AWS<br /> <b>Publication Date:</b> 12/30/2026 12:30 PM PST</p> \n<p><b>Description:</b></p> \n<p>The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service.</p> \n<p>We identified CVE-2026-156607, an issue in the DLS enforcement in the OpenSearch Security Plugin and Amazon OpenSearch Service. An authenticated remote user whose role is restricted by a DLS rule might be able to read field values and full document contents of restricted documents in the same index via crafted search aggregation requests. The issue affects read access only and does not allow the user to modify documents. </p> \n<p><b>Impacted versions:</b><br /> <b>- OpenSearch Security Plugin:</b> &gt;= 1.0.0.0 AND &lt; 2.19.8.0; &gt;= 3.0.0.0 AND &lt; 3.10.0.0<br /> <b>- Amazon OpenSearch Service:</b> all supported engine versions before service software release R20260720-P1</p> \n<p><b><a href=\"https://aws.amazon.com/security/security-bulletins/2026-241-aws/\">Refer to the article</a> for the most up-to-date and complete information.</b></p>"
+"last_updated": "2026-12-31 07:39:33 JST"
