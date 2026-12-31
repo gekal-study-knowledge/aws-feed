@@ -20,4 +20,11 @@
     "published": "2026-12-31 04:26:23"
     "fetched": "2026-12-31 07:39:34"
     "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server."
-"last_updated": "2026-12-31 07:39:34 JST"
+  "938bdaff7554b20cfd2ec67d690e8f2d":
+    "id": "938bdaff7554b20cfd2ec67d690e8f2d"
+    "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+    "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+    "published": "2026-12-31 08:30:18"
+    "fetched": "2026-12-31 12:23:19"
+    "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one."
+"last_updated": "2026-12-31 12:23:19 JST"
