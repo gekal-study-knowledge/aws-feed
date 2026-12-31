@@ -1,0 +1,23 @@
+"entries":
+  "36ed303aa9468150d9aaadf5413a011c":
+    "id": "36ed303aa9468150d9aaadf5413a011c"
+    "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
+    "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
+    "published": "2027-01-01 02:56:15"
+    "fetched": "2027-01-01 04:28:10"
+    "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes."
+  "db739e07b05c5584b738b13f2b54fc86":
+    "id": "db739e07b05c5584b738b13f2b54fc86"
+    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/"
+    "published": "2027-01-01 00:38:20"
+    "fetched": "2027-01-01 04:28:10"
+    "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy."
+  "041208fe0adcf4422799de4285cacc73":
+    "id": "041208fe0adcf4422799de4285cacc73"
+    "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
+    "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/"
+    "published": "2027-01-01 00:38:00"
+    "fetched": "2027-01-01 04:28:10"
+    "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes."
+"last_updated": "2027-01-01 04:28:10 JST"
