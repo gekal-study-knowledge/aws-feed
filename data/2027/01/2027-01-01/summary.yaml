@@ -1,15 +1,17 @@
 "date": "2027-01-01"
-"generated_at": "2027-01-01 06:00:44 JST"
+"generated_at": "2027-01-01 22:01:25 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 5
+"article_count": 6
 "sources":
   - "aws_japan_blog"
   - "aws_machine_learning_blog"
+  - "aws_whats_new"
 "overview": |
-  この日は AWS Japan ブログと AWS Machine Learning ブログから 5 本。AWS Japan ブログでは、2026 年 12 月 28 日に arXiv で公開したプレプリント論文に関する 2 本が載り、業務アプリケーション生成で仕様が決めていない判断を LLM がどう埋めるのかという人と LLM の境界を扱う論文解説と、研究者ではない筆者が AI エージェントを使って論文を書いた理由と方法を紹介した。Machine Learning ブログでは、約 21 億人が使う Samsung Account の SRE チームが Amazon Bedrock AgentCore 上に構築したマルチエージェント AIOps の 2 部作 (第 1 部はマネージドランタイム・可観測性・評価・ガードレールと、高リスクな変更は人が管理するアーキテクチャ、第 2 部は日々の活用事例とエージェンティックエンジニアリングへの移行、自律性拡大への準備) を公開。さらに、プロビジョニング容量ではなく保存データ量で課金される Amazon EBS Adaptive Volumes (gp3a / io2a) と、移行アセスメントでボリュームタイプを推奨して Adaptive Volumes へ移行する AWS Transform を組み合わせたブロックストレージのコスト削減を解説した。
+  この日は AWS Japan ブログ、AWS Machine Learning ブログ、What's New の 3 ソースから 6 本。AWS Japan ブログでは、2026 年 12 月 28 日に arXiv で公開したプレプリント論文に関する 2 本が載り、業務アプリケーション生成で仕様が決めていない判断を LLM がどう埋めるのかという人と LLM の境界を扱う論文解説と、研究者ではない筆者が AI エージェントを使って論文を書いた理由と方法を紹介した。Machine Learning ブログでは、約 21 億人が使う Samsung Account の SRE チームが Amazon Bedrock AgentCore 上に構築したマルチエージェント AIOps の 2 部作 (第 1 部はマネージドランタイム・可観測性・評価・ガードレールと、高リスクな変更は人が管理するアーキテクチャ、第 2 部は日々の活用事例とエージェンティックエンジニアリングへの移行、自律性拡大への準備) を公開。さらに、プロビジョニング容量ではなく保存データ量で課金される Amazon EBS Adaptive Volumes (gp3a / io2a) と、移行アセスメントでボリュームタイプを推奨して Adaptive Volumes へ移行する AWS Transform を組み合わせたブロックストレージのコスト削減を解説した。What's New では、Amazon Connect Customer のエージェント習熟度レベルが 1〜5 から 0〜10 に拡張され、習熟度ベースのルーティングで同じスキル内の新人と熟練者をより細かく区別して、転送や処理時間の削減に役立てられるようになった。
 "topics":
   - "生成 AI 研究: 業務アプリケーション生成で仕様が決めていない判断を LLM がどう埋めるかを扱う論文解説 (2026-12-28 arXiv 公開)"
   - "生成 AI 活用: 研究者ではない筆者が AI エージェントを使って論文を書いた理由と方法"
   - "Amazon Bedrock AgentCore: Samsung Account (約 21 億ユーザー) の SRE チームによるマルチエージェント AIOps 第 1 部 (アーキテクチャ、可観測性・評価・ガードレール、高リスク変更は人が管理)"
   - "Amazon Bedrock AgentCore: Samsung Account AIOps 第 2 部 (日々の活用事例、エージェンティックエンジニアリングへの移行、自律性の拡大)"
   - "Amazon EBS / AWS Transform: 保存データ量課金の EBS Adaptive Volumes (gp3a / io2a) と、AWS Transform によるボリュームタイプ推奨・移行でストレージコストを削減"
+  - "Amazon Connect: Amazon Connect Customer のエージェント習熟度レベルが 1〜5 から 0〜10 に拡張され、習熟度ベースのルーティングをより細かく制御可能に"
